@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-11-02T19:41:47Z",
-    "symbol": "LUNG",
-    "alert_id": "LUNG_PCT_DROP",
-    "type": "percent_change",
-    "action": "SELL",
-    "price": 2.555000066757202,
-    "change_pct": -14.261742726268384,
-    "value": -14.261742726268384,
-    "entry_price": null,
-    "pnl_pct": null,
-    "days_held": null,
-    "entry_alert_type": null,
-    "conviction_score": null,
-    "conviction_total": null,
-    "rr_ratio": null
-  },
-  {
     "timestamp": "2026-11-02T19:42:06Z",
     "symbol": "IQST",
     "alert_id": "IQST_PCT_DROP",
@@ -8498,5 +8481,22 @@
     "conviction_score": null,
     "conviction_total": null,
     "rr_ratio": null
+  },
+  {
+    "timestamp": "2026-11-30T09:13:02Z",
+    "symbol": "NTSK",
+    "alert_id": "NTSK_MTF_BULL",
+    "type": "mtf_alignment",
+    "action": "BUY",
+    "price": 28.5,
+    "change_pct": -0.8695652173913043,
+    "value": 3,
+    "entry_price": null,
+    "pnl_pct": null,
+    "days_held": null,
+    "entry_alert_type": null,
+    "conviction_score": 5,
+    "conviction_total": 5,
+    "rr_ratio": 1.5
   }
 ]
