@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-11-03T09:27:10Z",
-    "symbol": "AEYE",
-    "alert_id": "AEYE_MTF_BULL",
-    "type": "mtf_alignment",
-    "action": "BUY",
-    "price": 13.350000381469727,
-    "change_pct": 2.857451137960834e-06,
-    "value": 3,
-    "entry_price": null,
-    "pnl_pct": null,
-    "days_held": null,
-    "entry_alert_type": null,
-    "conviction_score": 4,
-    "conviction_total": 5,
-    "rr_ratio": 1.5
-  },
-  {
     "timestamp": "2026-11-03T11:10:57Z",
     "symbol": "OPTX",
     "alert_id": "OPTX_PCT_DROP",
@@ -8496,6 +8479,23 @@
     "days_held": null,
     "entry_alert_type": null,
     "conviction_score": 5,
+    "conviction_total": 5,
+    "rr_ratio": 1.5
+  },
+  {
+    "timestamp": "2026-12-01T09:11:38Z",
+    "symbol": "VPG",
+    "alert_id": "VPG_MTF_BULL",
+    "type": "mtf_alignment",
+    "action": "BUY",
+    "price": 50.209999084472656,
+    "change_pct": 7.746779151228873,
+    "value": 2,
+    "entry_price": null,
+    "pnl_pct": null,
+    "days_held": null,
+    "entry_alert_type": null,
+    "conviction_score": 4,
     "conviction_total": 5,
     "rr_ratio": 1.5
   }
