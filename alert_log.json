@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-11-04T19:12:01Z",
-    "symbol": "ECOR",
-    "alert_id": "ECOR_MTF_BULL",
-    "type": "mtf_alignment",
-    "action": "BUY",
-    "price": 8.119999885559082,
-    "change_pct": 12.934628942105272,
-    "value": 2,
-    "entry_price": null,
-    "pnl_pct": null,
-    "days_held": null,
-    "entry_alert_type": null,
-    "conviction_score": 4,
-    "conviction_total": 5,
-    "rr_ratio": 1.5
-  },
-  {
     "timestamp": "2026-11-04T20:11:24Z",
     "symbol": "SVCO",
     "alert_id": "SVCO_PCT_DROP",
@@ -8498,5 +8481,22 @@
     "conviction_score": null,
     "conviction_total": null,
     "rr_ratio": null
+  },
+  {
+    "timestamp": "2026-12-02T20:57:04Z",
+    "symbol": "FATN",
+    "alert_id": "FATN_SL_BREAK",
+    "type": "support_resistance",
+    "action": "SELL",
+    "price": 4.820000171661377,
+    "change_pct": 16.707022714304813,
+    "value": 4.820000171661377,
+    "entry_price": 4.679900169372559,
+    "pnl_pct": 2.9937,
+    "days_held": 0.21,
+    "entry_alert_type": "mtf_alignment",
+    "conviction_score": 4,
+    "conviction_total": 5,
+    "rr_ratio": 1.5
   }
 ]
