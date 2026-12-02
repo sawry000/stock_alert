@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-11-04T18:40:48Z",
-    "symbol": "TYGO",
-    "alert_id": "TYGO_PCT_UP",
-    "type": "percent_change",
-    "action": "BUY",
-    "price": 1.034999966621399,
-    "change_pct": 13.623884797606639,
-    "value": 13.623884797606639,
-    "entry_price": null,
-    "pnl_pct": null,
-    "days_held": null,
-    "entry_alert_type": null,
-    "conviction_score": 4,
-    "conviction_total": 5,
-    "rr_ratio": 1.5
-  },
-  {
     "timestamp": "2026-11-04T19:12:01Z",
     "symbol": "ECOR",
     "alert_id": "ECOR_MTF_BULL",
@@ -8498,5 +8481,22 @@
     "conviction_score": 4,
     "conviction_total": 5,
     "rr_ratio": 1.5
+  },
+  {
+    "timestamp": "2026-12-02T20:42:08Z",
+    "symbol": "FATN",
+    "alert_id": "FATN_TRAIL_ADJUST",
+    "type": "trailing_stop_moved",
+    "action": "ADJUST",
+    "price": 5.130000114440918,
+    "change_pct": 24.213074389596496,
+    "value": 4.8735,
+    "entry_price": 4.679900169372559,
+    "pnl_pct": null,
+    "days_held": null,
+    "entry_alert_type": null,
+    "conviction_score": null,
+    "conviction_total": null,
+    "rr_ratio": null
   }
 ]
