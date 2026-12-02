@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-11-04T16:42:55Z",
-    "symbol": "SHLS",
-    "alert_id": "SHLS_PCT_UP",
-    "type": "percent_change",
-    "action": "BUY",
-    "price": 9.375,
-    "change_pct": 10.294117647058822,
-    "value": 10.294117647058822,
-    "entry_price": null,
-    "pnl_pct": null,
-    "days_held": null,
-    "entry_alert_type": null,
-    "conviction_score": 5,
-    "conviction_total": 5,
-    "rr_ratio": 1.5
-  },
-  {
     "timestamp": "2026-11-04T17:12:22Z",
     "symbol": "DHX",
     "alert_id": "DHX_MA_DEATH",
@@ -8498,5 +8481,22 @@
     "conviction_score": 4,
     "conviction_total": 5,
     "rr_ratio": 1.5
+  },
+  {
+    "timestamp": "2026-12-02T17:10:54Z",
+    "symbol": "TGEN",
+    "alert_id": "TGEN_TRAIL_ADJUST",
+    "type": "trailing_stop_moved",
+    "action": "ADJUST",
+    "price": 2.820499897003174,
+    "change_pct": 43.17258360422203,
+    "value": 2.6795,
+    "entry_price": 2.6019999980926514,
+    "pnl_pct": null,
+    "days_held": null,
+    "entry_alert_type": null,
+    "conviction_score": null,
+    "conviction_total": null,
+    "rr_ratio": null
   }
 ]
