@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-11-04T17:26:44Z",
-    "symbol": "RIOT",
-    "alert_id": "RIOT_PCT_UP",
-    "type": "percent_change",
-    "action": "BUY",
-    "price": 15.984999656677246,
-    "change_pct": 14.341914568506764,
-    "value": 14.341914568506764,
-    "entry_price": null,
-    "pnl_pct": null,
-    "days_held": null,
-    "entry_alert_type": null,
-    "conviction_score": 4,
-    "conviction_total": 5,
-    "rr_ratio": 1.5
-  },
-  {
     "timestamp": "2026-11-04T17:28:06Z",
     "symbol": "FTK",
     "alert_id": "FTK_PCT_DROP",
@@ -8495,6 +8478,23 @@
     "pnl_pct": 4.558,
     "days_held": 0.06,
     "entry_alert_type": "percent_change",
+    "conviction_score": 4,
+    "conviction_total": 5,
+    "rr_ratio": 1.5
+  },
+  {
+    "timestamp": "2026-12-02T18:55:46Z",
+    "symbol": "AIXI",
+    "alert_id": "AIXI_PCT_UP",
+    "type": "percent_change",
+    "action": "BUY",
+    "price": 2.1410000324249268,
+    "change_pct": 49.72028198775712,
+    "value": 49.72028198775712,
+    "entry_price": null,
+    "pnl_pct": null,
+    "days_held": null,
+    "entry_alert_type": null,
     "conviction_score": 4,
     "conviction_total": 5,
     "rr_ratio": 1.5
