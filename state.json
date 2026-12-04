@@ -732,23 +732,13 @@
       "last_fired": "2026-12-03T09:10:54Z"
     },
     "last_buy_at": "2026-12-03T09:10:54Z",
-    "last_sell_at": "2026-12-02T17:55:56Z",
+    "last_sell_at": "2026-12-04T15:10:52Z",
     "TGEN_VOL_3X": {
       "last_fired": "2026-11-13T11:55:55Z"
     },
     "TGEN_SL_BREAK": {
-      "last_fired": "2026-12-02T17:55:56Z"
-    },
-    "last_buy_reminder_at": "2026-12-03T09:10:54Z",
-    "open_entry": 2.6700000762939453,
-    "open_time": "2026-12-03T09:10:54Z",
-    "open_peak": 2.797499895095825,
-    "open_stop": 2.403,
-    "open_target": 3.0705,
-    "open_conviction": 4,
-    "open_conviction_total": 5,
-    "open_rr_ratio": 1.5,
-    "open_alert_type": "percent_change"
+      "last_fired": "2026-12-04T15:10:52Z"
+    }
   },
   "WGS": {
     "WGS_BREAK_ABOVE": {
@@ -2576,9 +2566,9 @@
     "NCRA_SL_BREAK": {
       "last_fired": "2026-09-01T13:42:22Z"
     },
-    "last_sell_at": "2026-12-03T14:57:21Z",
+    "last_sell_at": "2026-12-04T15:11:47Z",
     "NCRA_MA_DEATH": {
-      "last_fired": "2026-12-03T14:57:21Z"
+      "last_fired": "2026-12-04T15:11:47Z"
     },
     "NCRA_PCT_DROP": {
       "last_fired": "2026-11-12T14:42:54Z"
@@ -2846,22 +2836,15 @@
     "CHPT_MA_DEATH": {
       "last_fired": "2026-11-23T14:43:06Z"
     },
-    "last_sell_at": "2026-11-23T14:43:06Z",
+    "last_sell_at": "2026-12-04T15:12:01Z",
     "_confirm_CHPT_MA_GOLD": 1,
     "CHPT_MTF_BULL": {
       "last_fired": "2026-12-04T14:42:09Z"
     },
     "last_buy_at": "2026-12-04T14:42:09Z",
-    "last_buy_reminder_at": "2026-12-04T14:42:09Z",
-    "open_entry": 12.63010025024414,
-    "open_time": "2026-12-04T14:42:09Z",
-    "open_peak": 12.63010025024414,
-    "open_stop": 11.3671,
-    "open_target": 14.5246,
-    "open_conviction": 5,
-    "open_conviction_total": 5,
-    "open_rr_ratio": 1.5,
-    "open_alert_type": "mtf_alignment"
+    "CHPT_SL_BREAK": {
+      "last_fired": "2026-12-04T15:12:01Z"
+    }
   },
   "TNDM": {
     "_confirm_TNDM_MTF_BULL": 1,
