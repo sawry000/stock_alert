@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-11-05T14:57:07Z",
-    "symbol": "OCC",
-    "alert_id": "OCC_PCT_DROP",
-    "type": "percent_change",
-    "action": "SELL",
-    "price": 9.90999984741211,
-    "change_pct": -11.557341834787065,
-    "value": -11.557341834787065,
-    "entry_price": null,
-    "pnl_pct": null,
-    "days_held": null,
-    "entry_alert_type": null,
-    "conviction_score": null,
-    "conviction_total": null,
-    "rr_ratio": null
-  },
-  {
     "timestamp": "2026-11-05T15:10:48Z",
     "symbol": "ALAB",
     "alert_id": "ALAB_PCT_DROP",
@@ -8498,5 +8481,22 @@
     "conviction_score": null,
     "conviction_total": null,
     "rr_ratio": null
+  },
+  {
+    "timestamp": "2026-12-07T14:56:57Z",
+    "symbol": "CVV",
+    "alert_id": "CVV_STAGNANT_EXIT",
+    "type": "stagnant_exit",
+    "action": "SELL",
+    "price": 4.5,
+    "change_pct": 8.6956556793323,
+    "value": 18.2,
+    "entry_price": 4.510000228881836,
+    "pnl_pct": -0.2217,
+    "days_held": 18.24,
+    "entry_alert_type": "mtf_alignment",
+    "conviction_score": 4,
+    "conviction_total": 5,
+    "rr_ratio": 1.5
   }
 ]
