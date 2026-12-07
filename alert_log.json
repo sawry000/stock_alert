@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-11-05T15:11:30Z",
-    "symbol": "SHLS",
-    "alert_id": "SHLS_SL_BREAK",
-    "type": "support_resistance",
-    "action": "SELL",
-    "price": 8.289999961853027,
-    "change_pct": -7.477678997176043,
-    "value": 8.289999961853027,
-    "entry_price": 9.375,
-    "pnl_pct": -11.5733,
-    "days_held": 0.94,
-    "entry_alert_type": "volume_spike",
-    "conviction_score": 5,
-    "conviction_total": 5,
-    "rr_ratio": 1.5
-  },
-  {
     "timestamp": "2026-11-05T15:11:34Z",
     "symbol": "LTRX",
     "alert_id": "LTRX_PCT_DROP",
@@ -8495,6 +8478,23 @@
     "pnl_pct": null,
     "days_held": null,
     "entry_alert_type": null,
+    "conviction_score": 4,
+    "conviction_total": 5,
+    "rr_ratio": 1.5
+  },
+  {
+    "timestamp": "2026-12-07T17:57:27Z",
+    "symbol": "SOTK",
+    "alert_id": "SOTK_MA_DEATH",
+    "type": "ma_crossover",
+    "action": "SELL",
+    "price": 4.400000095367432,
+    "change_pct": -5.1724090091395505,
+    "value": 0,
+    "entry_price": 4.650000095367432,
+    "pnl_pct": -5.3763,
+    "days_held": 5.36,
+    "entry_alert_type": "mtf_alignment",
     "conviction_score": 4,
     "conviction_total": 5,
     "rr_ratio": 1.5
