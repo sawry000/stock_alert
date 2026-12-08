@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-11-05T15:41:07Z",
-    "symbol": "FPS",
-    "alert_id": "FPS_PCT_DROP",
-    "type": "percent_change",
-    "action": "SELL",
-    "price": 19.260000228881836,
-    "change_pct": -14.399998982747395,
-    "value": -14.399998982747395,
-    "entry_price": null,
-    "pnl_pct": null,
-    "days_held": null,
-    "entry_alert_type": null,
-    "conviction_score": null,
-    "conviction_total": null,
-    "rr_ratio": null
-  },
-  {
     "timestamp": "2026-11-05T15:41:12Z",
     "symbol": "AMPG",
     "alert_id": "AMPG_PCT_DROP",
@@ -8498,5 +8481,22 @@
     "conviction_score": 4,
     "conviction_total": 5,
     "rr_ratio": 1.5
+  },
+  {
+    "timestamp": "2026-12-08T14:42:16Z",
+    "symbol": "NTRB",
+    "alert_id": "NTRB_TRAIL_ADJUST",
+    "type": "trailing_stop_moved",
+    "action": "ADJUST",
+    "price": 6.909900188446045,
+    "change_pct": 9.540118077488394,
+    "value": 6.5644,
+    "entry_price": 6.269999980926514,
+    "pnl_pct": null,
+    "days_held": null,
+    "entry_alert_type": null,
+    "conviction_score": null,
+    "conviction_total": null,
+    "rr_ratio": null
   }
 ]
