@@ -1847,7 +1847,8 @@
       "last_fired": "2026-10-21T13:41:48Z"
     },
     "_confirm_TKNO_RSI_OS": 1,
-    "_confirm_TKNO_MA_GOLD": 1
+    "_confirm_TKNO_MA_GOLD": 1,
+    "_confirm_TKNO_MTF_BULL": 1
   },
   "SNDK": {
     "SNDK_PCT_DROP": {
@@ -2208,7 +2209,7 @@
       "last_fired": "2026-12-09T13:57:04Z"
     },
     "last_buy_at": "2026-12-09T13:57:04Z",
-    "last_sell_at": "2026-11-04T15:12:06Z",
+    "last_sell_at": "2026-12-09T17:26:58Z",
     "LUNG_MA_GOLD": {
       "last_fired": "2026-08-02T02:27:14Z"
     },
@@ -2220,23 +2221,11 @@
       "last_fired": "2026-11-02T19:41:47Z"
     },
     "LUNG_SL_BREAK": {
-      "last_fired": "2026-11-02T18:41:44Z"
+      "last_fired": "2026-12-09T17:26:58Z"
     },
     "LUNG_SCORE_65": {
       "last_fired": "2026-10-29T21:57:06Z"
-    },
-    "last_buy_reminder_at": "2026-12-09T13:57:04Z",
-    "open_entry": 3.0799999237060547,
-    "open_time": "2026-12-08T17:26:53Z",
-    "open_peak": 3.4200000762939453,
-    "open_stop": 3.249000072479248,
-    "open_target": 3.542,
-    "open_conviction": 5,
-    "open_conviction_total": 5,
-    "open_rr_ratio": 1.5,
-    "open_alert_type": "mtf_alignment",
-    "open_stop_is_trailing": true,
-    "open_trailing_last_notified_stop": 3.2395000815391537
+    }
   },
   "WDC": {
     "WDC_MTF_BULL": {
@@ -2275,8 +2264,7 @@
       "last_fired": "2026-08-26T13:43:11Z"
     },
     "_confirm_BLZE_RSI_OS": 1,
-    "_confirm_BLZE_MA_GOLD": 1,
-    "_confirm_BLZE_MTF_BULL": 1
+    "_confirm_BLZE_MA_GOLD": 1
   },
   "AXTI": {
     "AXTI_MTF_BULL": {
@@ -2490,7 +2478,8 @@
     "open_conviction": 5,
     "open_conviction_total": 5,
     "open_rr_ratio": 1.5,
-    "open_alert_type": "mtf_alignment"
+    "open_alert_type": "mtf_alignment",
+    "_confirm_FTK_MTF_BULL": 1
   },
   "IQST": {
     "IQST_PCT_DROP": {
@@ -2644,7 +2633,8 @@
     },
     "AEYE_PCT_DROP": {
       "last_fired": "2026-11-17T19:56:42Z"
-    }
+    },
+    "_confirm_AEYE_MTF_BULL": 1
   },
   "CSAI": {
     "CSAI_PCT_DROP": {
@@ -2775,7 +2765,8 @@
       "last_fired": "2026-11-25T09:12:08Z"
     },
     "last_buy_at": "2026-11-25T09:12:08Z",
-    "last_sell_at": "2026-12-03T14:42:45Z"
+    "last_sell_at": "2026-12-03T14:42:45Z",
+    "_confirm_TLS_MTF_BULL": 1
   },
   "WRBY": {
     "WRBY_MTF_BULL": {
