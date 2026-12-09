@@ -21,7 +21,7 @@
     }
   },
   "__daily_summary__": {
-    "last_sent": "2026-12-08T02:12:27Z"
+    "last_sent": "2026-12-09T02:12:44Z"
   },
   "RDW": {
     "RDW_VOL_SPIKE": {
@@ -501,8 +501,7 @@
     "_confirm_XMTR_MA_GOLD": 1,
     "XMTR_SL_BREAK": {
       "last_fired": "2026-11-20T14:42:25Z"
-    },
-    "_confirm_XMTR_MTF_BULL": 1
+    }
   },
   "FLNC": {
     "FLNC_POS_SIZE": {
@@ -2125,7 +2124,7 @@
     "open_alert_type": "mtf_alignment"
   },
   "__position_status__": {
-    "last_sent": "2026-12-08T02:12:27Z"
+    "last_sent": "2026-12-09T02:12:44Z"
   },
   "PESI": {
     "PESI_MTF_BULL": {
@@ -2171,10 +2170,10 @@
     "_confirm_AGPU_RSI_OS": 1
   },
   "__earnings_alert__": {
-    "last_sent": "2026-12-08T02:12:28Z"
+    "last_sent": "2026-12-09T02:12:45Z"
   },
   "__trailing_stop_digest__": {
-    "last_sent": "2026-12-08T02:12:28Z"
+    "last_sent": "2026-12-09T02:12:45Z"
   },
   "RELL": {
     "RELL_MTF_BULL": {
@@ -2244,7 +2243,7 @@
     "_confirm_WDC_MTF_BULL": 1
   },
   "__universe_earnings_digest__": {
-    "last_sent": "2026-12-08T02:12:28Z"
+    "last_sent": "2026-12-09T02:12:45Z"
   },
   "BLZE": {
     "BLZE_MA_GOLD": {
@@ -2321,7 +2320,8 @@
     "open_conviction": 4,
     "open_conviction_total": 5,
     "open_rr_ratio": 1.5,
-    "open_alert_type": "mtf_alignment"
+    "open_alert_type": "mtf_alignment",
+    "_confirm_FATN_MTF_BULL": 1
   },
   "REAX": {
     "REAX_MTF_BULL": {
@@ -2335,8 +2335,7 @@
     "_confirm_REAX_MA_GOLD": 1,
     "REAX_PCT_DROP": {
       "last_fired": "2026-11-09T02:12:03Z"
-    },
-    "_confirm_REAX_MTF_BULL": 1
+    }
   },
   "CVV": {
     "CVV_MTF_BULL": {
@@ -2633,8 +2632,7 @@
     },
     "AEYE_PCT_DROP": {
       "last_fired": "2026-11-17T19:56:42Z"
-    },
-    "_confirm_AEYE_MTF_BULL": 1
+    }
   },
   "CSAI": {
     "CSAI_PCT_DROP": {
@@ -2777,7 +2775,8 @@
       "last_fired": "2026-11-25T09:12:08Z"
     },
     "last_buy_at": "2026-11-25T09:12:08Z",
-    "last_sell_at": "2026-12-03T14:42:45Z"
+    "last_sell_at": "2026-12-03T14:42:45Z",
+    "_confirm_TLS_MTF_BULL": 1
   },
   "WRBY": {
     "WRBY_MTF_BULL": {
@@ -2802,7 +2801,7 @@
     "last_buy_reminder_at": "2026-12-08T09:57:07Z",
     "open_entry": 36.497501373291016,
     "open_time": "2026-12-03T17:12:54Z",
-    "open_peak": 37.209999084472656,
+    "open_peak": 37.21,
     "open_stop": 32.8544,
     "open_target": 41.9612,
     "open_conviction": 4,
