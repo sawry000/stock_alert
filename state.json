@@ -1857,7 +1857,8 @@
       "last_fired": "2026-10-21T13:41:48Z"
     },
     "_confirm_TKNO_RSI_OS": 1,
-    "_confirm_TKNO_MA_GOLD": 1
+    "_confirm_TKNO_MA_GOLD": 1,
+    "_confirm_TKNO_MTF_BULL": 1
   },
   "SNDK": {
     "SNDK_PCT_DROP": {
@@ -1923,7 +1924,9 @@
     },
     "SVCO_SL_BREAK": {
       "last_fired": "2026-10-08T13:41:51Z"
-    }
+    },
+    "_confirm_SVCO_MA_GOLD": 1,
+    "_confirm_SVCO_MTF_BULL": 1
   },
   "VECO": {
     "VECO_PCT_DROP": {
@@ -2221,9 +2224,9 @@
   },
   "LUNG": {
     "LUNG_MTF_BULL": {
-      "last_fired": "2026-12-09T13:57:04Z"
+      "last_fired": "2026-12-10T13:27:09Z"
     },
-    "last_buy_at": "2026-12-09T13:57:04Z",
+    "last_buy_at": "2026-12-10T13:27:09Z",
     "last_sell_at": "2026-12-09T17:26:58Z",
     "LUNG_MA_GOLD": {
       "last_fired": "2026-08-02T02:27:14Z"
@@ -2241,7 +2244,16 @@
     "LUNG_SCORE_65": {
       "last_fired": "2026-10-29T21:57:06Z"
     },
-    "_confirm_LUNG_MTF_BULL": 1
+    "last_buy_reminder_at": "2026-12-10T13:27:09Z",
+    "open_entry": 2.950000047683716,
+    "open_time": "2026-12-10T13:27:09Z",
+    "open_peak": 2.950000047683716,
+    "open_stop": 2.655,
+    "open_target": 3.3925,
+    "open_conviction": 5,
+    "open_conviction_total": 5,
+    "open_rr_ratio": 1.5,
+    "open_alert_type": "mtf_alignment"
   },
   "WDC": {
     "WDC_MTF_BULL": {
@@ -2255,8 +2267,7 @@
     "WDC_PCT_DROP": {
       "last_fired": "2026-11-06T06:56:42Z"
     },
-    "_confirm_WDC_RSI_OS": 1,
-    "_confirm_WDC_MTF_BULL": 1
+    "_confirm_WDC_RSI_OS": 1
   },
   "__universe_earnings_digest__": {
     "last_sent": "2026-12-10T02:12:32Z"
@@ -2280,8 +2291,7 @@
       "last_fired": "2026-08-26T13:43:11Z"
     },
     "_confirm_BLZE_RSI_OS": 1,
-    "_confirm_BLZE_MA_GOLD": 1,
-    "_confirm_BLZE_MTF_BULL": 1
+    "_confirm_BLZE_MA_GOLD": 1
   },
   "AXTI": {
     "AXTI_MTF_BULL": {
@@ -2351,8 +2361,7 @@
     "_confirm_REAX_MA_GOLD": 1,
     "REAX_PCT_DROP": {
       "last_fired": "2026-11-09T02:12:03Z"
-    },
-    "_confirm_REAX_MTF_BULL": 1
+    }
   },
   "CVV": {
     "CVV_MTF_BULL": {
@@ -2650,8 +2659,7 @@
     },
     "AEYE_PCT_DROP": {
       "last_fired": "2026-11-17T19:56:42Z"
-    },
-    "_confirm_AEYE_MTF_BULL": 1
+    }
   },
   "CSAI": {
     "CSAI_PCT_DROP": {
@@ -2757,7 +2765,8 @@
       "last_fired": "2026-12-02T09:12:27Z"
     },
     "last_buy_at": "2026-12-02T09:12:27Z",
-    "_confirm_SOTK_MA_GOLD": 1
+    "_confirm_SOTK_MA_GOLD": 1,
+    "_confirm_SOTK_MTF_BULL": 1
   },
   "EVGO": {
     "EVGO_MTF_BULL": {
@@ -2795,8 +2804,7 @@
     "last_sell_at": "2026-11-23T02:12:17Z",
     "WRBY_MA_DEATH": {
       "last_fired": "2026-11-23T02:12:17Z"
-    },
-    "_confirm_WRBY_MTF_BULL": 1
+    }
   },
   "NTSK": {
     "NTSK_MTF_BULL": {
@@ -2855,7 +2863,6 @@
     "open_conviction": 4,
     "open_conviction_total": 5,
     "open_rr_ratio": 1.5,
-    "open_alert_type": "mtf_alignment",
-    "_confirm_VITL_MTF_BULL": 1
+    "open_alert_type": "mtf_alignment"
   }
 }
