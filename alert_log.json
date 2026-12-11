@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-11-06T02:11:50Z",
-    "symbol": "MNTK",
-    "alert_id": "MNTK_PCT_DROP",
-    "type": "percent_change",
-    "action": "SELL",
-    "price": 2.41,
-    "change_pct": -10.727515187435177,
-    "value": -10.727515187435177,
-    "entry_price": null,
-    "pnl_pct": null,
-    "days_held": null,
-    "entry_alert_type": null,
-    "conviction_score": null,
-    "conviction_total": null,
-    "rr_ratio": null
-  },
-  {
     "timestamp": "2026-11-06T02:11:52Z",
     "symbol": "BYRN",
     "alert_id": "BYRN_PCT_DROP",
@@ -8496,6 +8479,23 @@
     "days_held": null,
     "entry_alert_type": null,
     "conviction_score": 5,
+    "conviction_total": 5,
+    "rr_ratio": 1.5
+  },
+  {
+    "timestamp": "2026-12-11T21:12:22Z",
+    "symbol": "CVV",
+    "alert_id": "CVV_MTF_BULL",
+    "type": "mtf_alignment",
+    "action": "BUY",
+    "price": 4.71999979019165,
+    "change_pct": 1.0706576676843276,
+    "value": 3,
+    "entry_price": null,
+    "pnl_pct": null,
+    "days_held": null,
+    "entry_alert_type": null,
+    "conviction_score": 4,
     "conviction_total": 5,
     "rr_ratio": 1.5
   }

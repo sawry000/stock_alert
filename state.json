@@ -1748,7 +1748,8 @@
     },
     "SMTC_SL_BREAK": {
       "last_fired": "2026-10-12T13:56:20Z"
-    }
+    },
+    "_confirm_SMTC_MTF_BULL": 1
   },
   "MXL": {
     "MXL_MTF_BULL": {
@@ -2252,8 +2253,7 @@
     "open_conviction": 5,
     "open_conviction_total": 5,
     "open_rr_ratio": 1.5,
-    "open_alert_type": "mtf_alignment",
-    "_confirm_LUNG_MTF_BULL": 1
+    "open_alert_type": "mtf_alignment"
   },
   "WDC": {
     "WDC_MTF_BULL": {
@@ -2347,8 +2347,7 @@
     "open_conviction": 4,
     "open_conviction_total": 5,
     "open_rr_ratio": 1.5,
-    "open_alert_type": "mtf_alignment",
-    "_confirm_FATN_MTF_BULL": 1
+    "open_alert_type": "mtf_alignment"
   },
   "REAX": {
     "REAX_MTF_BULL": {
@@ -2366,9 +2365,9 @@
   },
   "CVV": {
     "CVV_MTF_BULL": {
-      "last_fired": "2026-12-08T13:57:15Z"
+      "last_fired": "2026-12-11T21:12:22Z"
     },
-    "last_buy_at": "2026-12-08T13:57:15Z",
+    "last_buy_at": "2026-12-11T21:12:22Z",
     "CVV_MA_DEATH": {
       "last_fired": "2026-08-24T16:42:08Z"
     },
@@ -2381,7 +2380,7 @@
       "last_fired": "2026-11-15T02:26:33Z"
     },
     "_confirm_CVV_MA_GOLD": 1,
-    "last_buy_reminder_at": "2026-12-08T13:57:15Z",
+    "last_buy_reminder_at": "2026-12-11T21:12:22Z",
     "open_entry": 4.6427998542785645,
     "open_time": "2026-12-07T17:27:10Z",
     "open_peak": 4.957499980926514,
@@ -2390,8 +2389,7 @@
     "open_conviction": 4,
     "open_conviction_total": 5,
     "open_rr_ratio": 1.5,
-    "open_alert_type": "mtf_alignment",
-    "_confirm_CVV_MTF_BULL": 1
+    "open_alert_type": "mtf_alignment"
   },
   "DHX": {
     "DHX_MA_DEATH": {
@@ -2780,7 +2778,8 @@
       "last_fired": "2026-11-25T09:12:08Z"
     },
     "last_buy_at": "2026-11-25T09:12:08Z",
-    "last_sell_at": "2026-12-03T14:42:45Z"
+    "last_sell_at": "2026-12-03T14:42:45Z",
+    "_confirm_TLS_MTF_BULL": 1
   },
   "WRBY": {
     "WRBY_MTF_BULL": {
@@ -2809,7 +2808,8 @@
     },
     "NTSK_SL_BREAK": {
       "last_fired": "2026-12-11T14:43:37Z"
-    }
+    },
+    "_confirm_NTSK_MTF_BULL": 1
   },
   "CHPT": {
     "CHPT_MA_DEATH": {
