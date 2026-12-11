@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-11-05T23:55:57Z",
-    "symbol": "OPTX",
-    "alert_id": "OPTX_PCT_DROP",
-    "type": "percent_change",
-    "action": "SELL",
-    "price": 3.765000104904175,
-    "change_pct": -17.434208225785632,
-    "value": -17.434208225785632,
-    "entry_price": null,
-    "pnl_pct": null,
-    "days_held": null,
-    "entry_alert_type": null,
-    "conviction_score": null,
-    "conviction_total": null,
-    "rr_ratio": null
-  },
-  {
     "timestamp": "2026-11-06T02:11:10Z",
     "symbol": "BWEN",
     "alert_id": "BWEN_PCT_DROP",
@@ -8498,5 +8481,22 @@
     "conviction_score": 4,
     "conviction_total": 5,
     "rr_ratio": 1.5
+  },
+  {
+    "timestamp": "2026-12-11T14:56:03Z",
+    "symbol": "WGS",
+    "alert_id": "WGS_MA_DEATH",
+    "type": "ma_crossover",
+    "action": "SELL",
+    "price": 51.56520080566406,
+    "change_pct": -1.2160904106052497,
+    "value": 0,
+    "entry_price": null,
+    "pnl_pct": null,
+    "days_held": null,
+    "entry_alert_type": null,
+    "conviction_score": null,
+    "conviction_total": null,
+    "rr_ratio": null
   }
 ]
