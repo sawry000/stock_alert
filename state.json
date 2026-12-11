@@ -2390,8 +2390,7 @@
     "open_conviction": 4,
     "open_conviction_total": 5,
     "open_rr_ratio": 1.5,
-    "open_alert_type": "mtf_alignment",
-    "_confirm_CVV_MTF_BULL": 1
+    "open_alert_type": "mtf_alignment"
   },
   "DHX": {
     "DHX_MA_DEATH": {
@@ -2781,7 +2780,8 @@
       "last_fired": "2026-11-25T09:12:08Z"
     },
     "last_buy_at": "2026-11-25T09:12:08Z",
-    "last_sell_at": "2026-12-03T14:42:45Z"
+    "last_sell_at": "2026-12-03T14:42:45Z",
+    "_confirm_TLS_MTF_BULL": 1
   },
   "WRBY": {
     "WRBY_MTF_BULL": {
@@ -2810,7 +2810,8 @@
     },
     "NTSK_SL_BREAK": {
       "last_fired": "2026-12-11T14:43:37Z"
-    }
+    },
+    "_confirm_NTSK_MTF_BULL": 1
   },
   "CHPT": {
     "CHPT_MA_DEATH": {
