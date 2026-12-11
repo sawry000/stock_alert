@@ -1843,9 +1843,9 @@
     "open_position": true,
     "last_buy_at": "2026-11-06T09:11:32Z",
     "TKNO_MA_DEATH": {
-      "last_fired": "2026-10-15T13:41:37Z"
+      "last_fired": "2026-12-11T14:41:56Z"
     },
-    "last_sell_at": "2026-12-11T12:11:32Z",
+    "last_sell_at": "2026-12-11T14:41:56Z",
     "TKNO_MA_GOLD": {
       "last_fired": "2026-08-04T18:41:39Z"
     },
@@ -2065,7 +2065,7 @@
     "last_buy_reminder_at": "2026-12-11T09:56:28Z",
     "open_entry": 0.6499999761581421,
     "open_time": "2026-12-11T09:56:28Z",
-    "open_peak": 0.6499999761581421,
+    "open_peak": 0.6531000137329102,
     "open_stop": 0.585,
     "open_target": 0.7475,
     "open_conviction": 4,
@@ -2387,8 +2387,7 @@
     "open_conviction": 4,
     "open_conviction_total": 5,
     "open_rr_ratio": 1.5,
-    "open_alert_type": "mtf_alignment",
-    "_confirm_CVV_MTF_BULL": 1
+    "open_alert_type": "mtf_alignment"
   },
   "DHX": {
     "DHX_MA_DEATH": {
@@ -2487,12 +2486,12 @@
     "FTK_SL_BREAK": {
       "last_fired": "2026-12-10T19:12:01Z"
     },
-    "last_sell_at": "2026-12-10T19:12:01Z",
+    "last_sell_at": "2026-12-11T14:42:53Z",
     "FTK_PCT_DROP": {
       "last_fired": "2026-11-05T19:11:28Z"
     },
     "FTK_MA_DEATH": {
-      "last_fired": "2026-10-12T02:27:19Z"
+      "last_fired": "2026-12-11T14:42:53Z"
     }
   },
   "IQST": {
@@ -2778,8 +2777,7 @@
       "last_fired": "2026-11-25T09:12:08Z"
     },
     "last_buy_at": "2026-11-25T09:12:08Z",
-    "last_sell_at": "2026-12-03T14:42:45Z",
-    "_confirm_TLS_MTF_BULL": 1
+    "last_sell_at": "2026-12-03T14:42:45Z"
   },
   "WRBY": {
     "WRBY_MTF_BULL": {
@@ -2802,19 +2800,13 @@
       "last_fired": "2026-12-10T09:42:35Z"
     },
     "last_buy_at": "2026-12-10T09:42:35Z",
-    "last_sell_at": "2026-12-03T14:42:51Z",
-    "last_buy_reminder_at": "2026-12-10T09:42:35Z",
-    "open_entry": 36.497501373291016,
-    "open_time": "2026-12-03T17:12:54Z",
-    "open_peak": 37.21,
-    "open_stop": 32.8544,
-    "open_target": 41.9612,
-    "open_conviction": 4,
-    "open_conviction_total": 5,
-    "open_rr_ratio": 1.5,
-    "open_alert_type": "mtf_alignment",
+    "last_sell_at": "2026-12-11T14:43:37Z",
     "NTSK_SCORE_65": {
       "last_fired": "2026-12-04T13:27:30Z"
+    },
+    "_confirm_NTSK_MTF_BULL": 1,
+    "NTSK_SL_BREAK": {
+      "last_fired": "2026-12-11T14:43:37Z"
     }
   },
   "CHPT": {
@@ -2848,7 +2840,8 @@
     "VITL_SL_BREAK": {
       "last_fired": "2026-12-10T18:11:56Z"
     },
-    "last_sell_at": "2026-12-10T18:11:56Z"
+    "last_sell_at": "2026-12-10T18:11:56Z",
+    "_confirm_VITL_MTF_BULL": 1
   },
   "VRA": {
     "VRA_MTF_BULL": {
@@ -2858,7 +2851,7 @@
     "last_buy_reminder_at": "2026-12-11T09:27:34Z",
     "open_entry": 6.110000133514404,
     "open_time": "2026-12-11T09:27:34Z",
-    "open_peak": 6.110000133514404,
+    "open_peak": 6.260000228881836,
     "open_stop": 5.499,
     "open_target": 7.0265,
     "open_conviction": 5,
