@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-11-05T23:41:14Z",
-    "symbol": "VELO",
-    "alert_id": "VELO_PCT_DROP",
-    "type": "percent_change",
-    "action": "SELL",
-    "price": 4.840000152587891,
-    "change_pct": -14.260404737149848,
-    "value": -14.260404737149848,
-    "entry_price": null,
-    "pnl_pct": null,
-    "days_held": null,
-    "entry_alert_type": null,
-    "conviction_score": null,
-    "conviction_total": null,
-    "rr_ratio": null
-  },
-  {
     "timestamp": "2026-11-05T23:41:16Z",
     "symbol": "AMPG",
     "alert_id": "AMPG_PCT_DROP",
@@ -8498,5 +8481,22 @@
     "conviction_score": 4,
     "conviction_total": 5,
     "rr_ratio": 1.5
+  },
+  {
+    "timestamp": "2026-12-11T10:10:53Z",
+    "symbol": "WGS",
+    "alert_id": "WGS_PCT_DROP",
+    "type": "percent_change",
+    "action": "SELL",
+    "price": 52.900001525878906,
+    "change_pct": -16.535182193311922,
+    "value": -16.535182193311922,
+    "entry_price": null,
+    "pnl_pct": null,
+    "days_held": null,
+    "entry_alert_type": null,
+    "conviction_score": null,
+    "conviction_total": null,
+    "rr_ratio": null
   }
 ]

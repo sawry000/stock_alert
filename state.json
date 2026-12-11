@@ -758,14 +758,14 @@
       "last_fired": "2026-06-03T13:33:17Z"
     },
     "WGS_PCT_DROP": {
-      "last_fired": "2026-12-11T02:10:48Z"
+      "last_fired": "2026-12-11T10:10:53Z"
     },
     "open_position": true,
     "last_buy_at": "2026-09-24T14:41:10Z",
     "WGS_MA_DEATH": {
       "last_fired": "2026-09-29T15:11:01Z"
     },
-    "last_sell_at": "2026-12-11T02:10:48Z",
+    "last_sell_at": "2026-12-11T10:10:53Z",
     "WGS_SL_BREAK": {
       "last_fired": "2026-09-29T14:55:56Z"
     }
@@ -2387,8 +2387,7 @@
     "open_conviction": 4,
     "open_conviction_total": 5,
     "open_rr_ratio": 1.5,
-    "open_alert_type": "mtf_alignment",
-    "_confirm_CVV_MTF_BULL": 1
+    "open_alert_type": "mtf_alignment"
   },
   "DHX": {
     "DHX_MA_DEATH": {
@@ -2778,8 +2777,7 @@
       "last_fired": "2026-11-25T09:12:08Z"
     },
     "last_buy_at": "2026-11-25T09:12:08Z",
-    "last_sell_at": "2026-12-03T14:42:45Z",
-    "_confirm_TLS_MTF_BULL": 1
+    "last_sell_at": "2026-12-03T14:42:45Z"
   },
   "WRBY": {
     "WRBY_MTF_BULL": {
@@ -2815,7 +2813,8 @@
     "open_alert_type": "mtf_alignment",
     "NTSK_SCORE_65": {
       "last_fired": "2026-12-04T13:27:30Z"
-    }
+    },
+    "_confirm_NTSK_MTF_BULL": 1
   },
   "CHPT": {
     "CHPT_MA_DEATH": {
