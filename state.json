@@ -119,7 +119,7 @@
     "last_buy_reminder_at": "2026-12-10T09:25:42Z",
     "open_entry": 240.75999450683594,
     "open_time": "2026-12-10T09:25:42Z",
-    "open_peak": 256.510009765625,
+    "open_peak": 257.83050537109375,
     "open_stop": 216.684,
     "open_target": 276.874,
     "open_conviction": 4,
@@ -1748,8 +1748,7 @@
     },
     "SMTC_SL_BREAK": {
       "last_fired": "2026-10-12T13:56:20Z"
-    },
-    "_confirm_SMTC_MTF_BULL": 1
+    }
   },
   "MXL": {
     "MXL_MTF_BULL": {
@@ -1904,8 +1903,7 @@
     "open_conviction_total": 5,
     "open_rr_ratio": 1.5,
     "open_alert_type": "mtf_alignment",
-    "_confirm_RFIL_MA_GOLD": 1,
-    "_confirm_RFIL_MTF_BULL": 1
+    "_confirm_RFIL_MA_GOLD": 1
   },
   "SVCO": {
     "SVCO_MTF_BULL": {
@@ -2384,14 +2382,13 @@
     "last_buy_reminder_at": "2026-12-08T13:57:15Z",
     "open_entry": 4.6427998542785645,
     "open_time": "2026-12-07T17:27:10Z",
-    "open_peak": 4.860000133514404,
+    "open_peak": 4.922599792480469,
     "open_stop": 4.2246,
     "open_target": 5.27,
     "open_conviction": 4,
     "open_conviction_total": 5,
     "open_rr_ratio": 1.5,
-    "open_alert_type": "mtf_alignment",
-    "_confirm_CVV_MTF_BULL": 1
+    "open_alert_type": "mtf_alignment"
   },
   "DHX": {
     "DHX_MA_DEATH": {
@@ -2781,7 +2778,8 @@
       "last_fired": "2026-11-25T09:12:08Z"
     },
     "last_buy_at": "2026-11-25T09:12:08Z",
-    "last_sell_at": "2026-12-03T14:42:45Z"
+    "last_sell_at": "2026-12-03T14:42:45Z",
+    "_confirm_TLS_MTF_BULL": 1
   },
   "WRBY": {
     "WRBY_MTF_BULL": {
@@ -2845,7 +2843,7 @@
       "last_fired": "2026-12-10T18:11:56Z"
     },
     "last_sell_at": "2026-12-10T18:11:56Z",
-    "_confirm_VITL_MA_GOLD": 1
+    "_confirm_VITL_MTF_BULL": 1
   },
   "VRA": {
     "VRA_MTF_BULL": {
