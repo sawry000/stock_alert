@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-11-06T09:11:32Z",
-    "symbol": "TKNO",
-    "alert_id": "TKNO_MTF_BULL",
-    "type": "mtf_alignment",
-    "action": "BUY",
-    "price": 7.880000114440918,
-    "change_pct": 6.919947278709876,
-    "value": 3,
-    "entry_price": null,
-    "pnl_pct": null,
-    "days_held": null,
-    "entry_alert_type": null,
-    "conviction_score": 5,
-    "conviction_total": 5,
-    "rr_ratio": 1.5
-  },
-  {
     "timestamp": "2026-11-06T09:26:20Z",
     "symbol": "SVCO",
     "alert_id": "SVCO_MTF_BULL",
@@ -8498,5 +8481,22 @@
     "conviction_score": 4,
     "conviction_total": 5,
     "rr_ratio": 1.5
+  },
+  {
+    "timestamp": "2026-12-15T16:26:58Z",
+    "symbol": "NEOV",
+    "alert_id": "NEOV_PCT_DROP",
+    "type": "percent_change",
+    "action": "SELL",
+    "price": 1.440000057220459,
+    "change_pct": -15.049256255061122,
+    "value": -15.049256255061122,
+    "entry_price": null,
+    "pnl_pct": null,
+    "days_held": null,
+    "entry_alert_type": null,
+    "conviction_score": null,
+    "conviction_total": null,
+    "rr_ratio": null
   }
 ]
