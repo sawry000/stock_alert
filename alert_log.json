@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-11-06T09:11:24Z",
-    "symbol": "ZVIA",
-    "alert_id": "ZVIA_MA_GOLD",
-    "type": "ma_crossover",
-    "action": "BUY",
-    "price": 1.3600000143051147,
-    "change_pct": -2.8571418353489406,
-    "value": 0.005,
-    "entry_price": null,
-    "pnl_pct": null,
-    "days_held": null,
-    "entry_alert_type": null,
-    "conviction_score": 4,
-    "conviction_total": 5,
-    "rr_ratio": 1.5
-  },
-  {
     "timestamp": "2026-11-06T09:11:32Z",
     "symbol": "TKNO",
     "alert_id": "TKNO_MTF_BULL",
@@ -8498,5 +8481,22 @@
     "conviction_score": null,
     "conviction_total": null,
     "rr_ratio": null
+  },
+  {
+    "timestamp": "2026-12-15T15:42:08Z",
+    "symbol": "DHX",
+    "alert_id": "DHX_SL_BREAK",
+    "type": "support_resistance",
+    "action": "SELL",
+    "price": 4.235000133514404,
+    "change_pct": -4.8314535947415465,
+    "value": 4.235000133514404,
+    "entry_price": 3.990000009536743,
+    "pnl_pct": 6.1404,
+    "days_held": 11.15,
+    "entry_alert_type": "mtf_alignment",
+    "conviction_score": 4,
+    "conviction_total": 5,
+    "rr_ratio": 1.5
   }
 ]
