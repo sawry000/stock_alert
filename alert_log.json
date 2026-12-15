@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-11-06T09:11:17Z",
-    "symbol": "BRCB",
-    "alert_id": "BRCB_VOL_2X",
-    "type": "volume_spike",
-    "action": "BUY",
-    "price": 10.569999694824219,
-    "change_pct": -0.8442805363581743,
-    "value": 2.2207009126208788,
-    "entry_price": null,
-    "pnl_pct": null,
-    "days_held": null,
-    "entry_alert_type": null,
-    "conviction_score": 4,
-    "conviction_total": 5,
-    "rr_ratio": 1.5
-  },
-  {
     "timestamp": "2026-11-06T09:11:24Z",
     "symbol": "ZVIA",
     "alert_id": "ZVIA_MA_GOLD",
@@ -8498,5 +8481,22 @@
     "conviction_score": 5,
     "conviction_total": 5,
     "rr_ratio": 1.5
+  },
+  {
+    "timestamp": "2026-12-15T14:56:38Z",
+    "symbol": "BRCB",
+    "alert_id": "BRCB_MA_DEATH",
+    "type": "ma_crossover",
+    "action": "SELL",
+    "price": 9.899999618530273,
+    "change_pct": -1.7857173267676134,
+    "value": 0,
+    "entry_price": null,
+    "pnl_pct": null,
+    "days_held": null,
+    "entry_alert_type": null,
+    "conviction_score": null,
+    "conviction_total": null,
+    "rr_ratio": null
   }
 ]
