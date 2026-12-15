@@ -2246,13 +2246,15 @@
     "last_buy_reminder_at": "2026-12-10T13:27:09Z",
     "open_entry": 2.950000047683716,
     "open_time": "2026-12-10T13:27:09Z",
-    "open_peak": 3.184999942779541,
-    "open_stop": 2.655,
+    "open_peak": 3.240000009536743,
+    "open_stop": 3.078000009059906,
     "open_target": 3.3925,
     "open_conviction": 5,
     "open_conviction_total": 5,
     "open_rr_ratio": 1.5,
-    "open_alert_type": "mtf_alignment"
+    "open_alert_type": "mtf_alignment",
+    "open_stop_is_trailing": true,
+    "open_trailing_last_notified_stop": 3.078000009059906
   },
   "WDC": {
     "WDC_MTF_BULL": {
@@ -2775,7 +2777,7 @@
     "last_buy_reminder_at": "2026-12-15T09:27:28Z",
     "open_entry": 9.869999885559082,
     "open_time": "2026-12-15T09:27:28Z",
-    "open_peak": 10.199999809265137,
+    "open_peak": 10.3100004196167,
     "open_stop": 8.946,
     "open_target": 11.2557,
     "open_conviction": 5,
@@ -2791,12 +2793,12 @@
     "WRBY_SL_BREAK": {
       "last_fired": "2026-11-19T20:11:53Z"
     },
-    "last_sell_at": "2026-12-11T12:42:24Z",
+    "last_sell_at": "2026-12-15T17:26:58Z",
     "WRBY_MA_DEATH": {
       "last_fired": "2026-11-23T02:12:17Z"
     },
     "WRBY_PCT_DROP": {
-      "last_fired": "2026-12-11T12:42:24Z"
+      "last_fired": "2026-12-15T17:26:58Z"
     }
   },
   "NTSK": {
