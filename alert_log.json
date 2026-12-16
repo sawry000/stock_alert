@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-11-06T21:12:40Z",
-    "symbol": "XMTR",
-    "alert_id": "XMTR_MTF_BULL",
-    "type": "mtf_alignment",
-    "action": "BUY",
-    "price": 114.94999694824219,
-    "change_pct": 6.950127417419225,
-    "value": 3,
-    "entry_price": null,
-    "pnl_pct": null,
-    "days_held": null,
-    "entry_alert_type": null,
-    "conviction_score": 5,
-    "conviction_total": 5,
-    "rr_ratio": 1.5
-  },
-  {
     "timestamp": "2026-11-06T23:27:14Z",
     "symbol": "REAX",
     "alert_id": "REAX_PCT_DROP",
@@ -8496,6 +8479,23 @@
     "days_held": 2.33,
     "entry_alert_type": "alert_score",
     "conviction_score": 5,
+    "conviction_total": 5,
+    "rr_ratio": 1.5
+  },
+  {
+    "timestamp": "2026-12-16T19:26:57Z",
+    "symbol": "WDC",
+    "alert_id": "WDC_MTF_BULL",
+    "type": "mtf_alignment",
+    "action": "BUY",
+    "price": 342.4800109863281,
+    "change_pct": 9.843308111087772,
+    "value": 3,
+    "entry_price": null,
+    "pnl_pct": null,
+    "days_held": null,
+    "entry_alert_type": null,
+    "conviction_score": 4,
     "conviction_total": 5,
     "rr_ratio": 1.5
   }
