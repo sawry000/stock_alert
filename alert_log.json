@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-11-06T19:26:19Z",
-    "symbol": "AMPX",
-    "alert_id": "AMPX_VOL_3X",
-    "type": "volume_spike",
-    "action": "BUY",
-    "price": 8.630000114440918,
-    "change_pct": 16.700474840309916,
-    "value": 3.583575889419158,
-    "entry_price": null,
-    "pnl_pct": null,
-    "days_held": null,
-    "entry_alert_type": null,
-    "conviction_score": 4,
-    "conviction_total": 5,
-    "rr_ratio": 1.5
-  },
-  {
     "timestamp": "2026-11-06T19:26:20Z",
     "symbol": "AMPX",
     "alert_id": "AMPX_PCT_UP",
@@ -8498,5 +8481,22 @@
     "conviction_score": 4,
     "conviction_total": 5,
     "rr_ratio": 1.5
+  },
+  {
+    "timestamp": "2026-12-16T14:42:11Z",
+    "symbol": "FATN",
+    "alert_id": "FATN_TRAIL_ADJUST",
+    "type": "trailing_stop_moved",
+    "action": "ADJUST",
+    "price": 4.900000095367432,
+    "change_pct": 10.112366413260746,
+    "value": 4.655,
+    "entry_price": 4.46999979019165,
+    "pnl_pct": null,
+    "days_held": null,
+    "entry_alert_type": null,
+    "conviction_score": null,
+    "conviction_total": null,
+    "rr_ratio": null
   }
 ]
