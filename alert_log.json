@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-11-06T18:10:43Z",
-    "symbol": "RIOT",
-    "alert_id": "RIOT_PCT_UP",
-    "type": "percent_change",
-    "action": "BUY",
-    "price": 16.514999389648438,
-    "change_pct": 15.732301258923881,
-    "value": 15.732301258923881,
-    "entry_price": null,
-    "pnl_pct": null,
-    "days_held": null,
-    "entry_alert_type": null,
-    "conviction_score": 4,
-    "conviction_total": 5,
-    "rr_ratio": 1.5
-  },
-  {
     "timestamp": "2026-11-06T19:26:19Z",
     "symbol": "AMPX",
     "alert_id": "AMPX_VOL_3X",
@@ -8496,6 +8479,23 @@
     "days_held": null,
     "entry_alert_type": null,
     "conviction_score": 5,
+    "conviction_total": 5,
+    "rr_ratio": 1.5
+  },
+  {
+    "timestamp": "2026-12-16T14:12:35Z",
+    "symbol": "CHPT",
+    "alert_id": "CHPT_MTF_BULL",
+    "type": "mtf_alignment",
+    "action": "BUY",
+    "price": 8.819999694824219,
+    "change_pct": 1.2629126845489997,
+    "value": 2,
+    "entry_price": null,
+    "pnl_pct": null,
+    "days_held": null,
+    "entry_alert_type": null,
+    "conviction_score": 4,
     "conviction_total": 5,
     "rr_ratio": 1.5
   }
