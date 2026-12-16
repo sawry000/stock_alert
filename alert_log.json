@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-11-06T21:11:11Z",
-    "symbol": "SHLS",
-    "alert_id": "SHLS_PCT_UP",
-    "type": "percent_change",
-    "action": "BUY",
-    "price": 10.079999923706055,
-    "change_pct": 12.249442357528444,
-    "value": 12.249442357528444,
-    "entry_price": null,
-    "pnl_pct": null,
-    "days_held": null,
-    "entry_alert_type": null,
-    "conviction_score": 5,
-    "conviction_total": 5,
-    "rr_ratio": 1.5
-  },
-  {
     "timestamp": "2026-11-06T21:12:20Z",
     "symbol": "ECOR",
     "alert_id": "ECOR_PCT_DROP",
@@ -8498,5 +8481,22 @@
     "conviction_score": 4,
     "conviction_total": 5,
     "rr_ratio": 1.5
+  },
+  {
+    "timestamp": "2026-12-16T16:42:04Z",
+    "symbol": "BLIN",
+    "alert_id": "BLIN_MA_DEATH",
+    "type": "ma_crossover",
+    "action": "SELL",
+    "price": 0.550000011920929,
+    "change_pct": -8.98560120454592,
+    "value": 0,
+    "entry_price": null,
+    "pnl_pct": null,
+    "days_held": null,
+    "entry_alert_type": null,
+    "conviction_score": null,
+    "conviction_total": null,
+    "rr_ratio": null
   }
 ]
