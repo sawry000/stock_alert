@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-11-08T02:10:40Z",
-    "symbol": "RIOT",
-    "alert_id": "RIOT_PCT_UP",
-    "type": "percent_change",
-    "action": "BUY",
-    "price": 16.709999084472656,
-    "change_pct": 17.09880227380979,
-    "value": 17.09880227380979,
-    "entry_price": null,
-    "pnl_pct": null,
-    "days_held": null,
-    "entry_alert_type": null,
-    "conviction_score": 4,
-    "conviction_total": 5,
-    "rr_ratio": 1.5
-  },
-  {
     "timestamp": "2026-11-08T02:11:10Z",
     "symbol": "SHLS",
     "alert_id": "SHLS_PCT_UP",
@@ -8484,6 +8467,23 @@
   },
   {
     "timestamp": "2026-12-16T23:12:19Z",
+    "symbol": "NCRA",
+    "alert_id": "NCRA_PCT_DROP",
+    "type": "percent_change",
+    "action": "SELL",
+    "price": 1.2400000095367432,
+    "change_pct": -15.06267487247461,
+    "value": -15.06267487247461,
+    "entry_price": null,
+    "pnl_pct": null,
+    "days_held": null,
+    "entry_alert_type": null,
+    "conviction_score": null,
+    "conviction_total": null,
+    "rr_ratio": null
+  },
+  {
+    "timestamp": "2026-12-17T07:12:38Z",
     "symbol": "NCRA",
     "alert_id": "NCRA_PCT_DROP",
     "type": "percent_change",
