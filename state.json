@@ -522,9 +522,7 @@
     },
     "XMTR_SL_BREAK": {
       "last_fired": "2026-11-20T14:42:25Z"
-    },
-    "_confirm_XMTR_MA_GOLD": 1,
-    "_confirm_XMTR_MTF_BULL": 1
+    }
   },
   "FLNC": {
     "FLNC_POS_SIZE": {
@@ -1073,7 +1071,7 @@
     "last_buy_reminder_at": "2026-12-18T17:11:16Z",
     "open_entry": 8.375,
     "open_time": "2026-12-18T17:11:16Z",
-    "open_peak": 8.645000457763672,
+    "open_peak": 8.71500015258789,
     "open_stop": 7.5375,
     "open_target": 9.6312,
     "open_conviction": 4,
@@ -1771,7 +1769,8 @@
     "SMTC_SL_BREAK": {
       "last_fired": "2026-10-12T13:56:20Z"
     },
-    "_confirm_SMTC_MA_GOLD": 1
+    "_confirm_SMTC_MA_GOLD": 1,
+    "_confirm_SMTC_MTF_BULL": 1
   },
   "MXL": {
     "MXL_MTF_BULL": {
@@ -1843,7 +1842,7 @@
     "VPG_MA_GOLD": {
       "last_fired": "2026-09-27T02:11:25Z"
     },
-    "_confirm_VPG_MA_GOLD": 1
+    "_confirm_VPG_MTF_BULL": 1
   },
   "TMCI": {
     "TMCI_MTF_BULL": {
@@ -1864,8 +1863,7 @@
     "TMCI_SL_BREAK": {
       "last_fired": "2026-12-18T17:26:44Z"
     },
-    "_confirm_TMCI_MA_GOLD": 1,
-    "_confirm_TMCI_MTF_BULL": 1
+    "_confirm_TMCI_MA_GOLD": 1
   },
   "TKNO": {
     "TKNO_MTF_BULL": {
@@ -1899,7 +1897,8 @@
     "open_alert_type": "mtf_alignment",
     "_confirm_TKNO_MA_GOLD": 1,
     "open_stop_is_trailing": true,
-    "open_trailing_last_notified_stop": 8.630750036239624
+    "open_trailing_last_notified_stop": 8.630750036239624,
+    "_confirm_TKNO_MTF_BULL": 1
   },
   "SNDK": {
     "SNDK_PCT_DROP": {
@@ -1917,7 +1916,8 @@
     "SNDK_SL_BREAK": {
       "last_fired": "2026-12-18T14:56:33Z"
     },
-    "_confirm_SNDK_RSI_OS": 1
+    "_confirm_SNDK_RSI_OS": 1,
+    "_confirm_SNDK_MTF_BULL": 1
   },
   "RFIL": {
     "RFIL_MTF_BULL": {
@@ -1978,7 +1978,9 @@
     "open_conviction": 4,
     "open_conviction_total": 5,
     "open_rr_ratio": 1.5,
-    "open_alert_type": "mtf_alignment"
+    "open_alert_type": "mtf_alignment",
+    "_confirm_SVCO_MA_GOLD": 1,
+    "_confirm_SVCO_MTF_BULL": 1
   },
   "VECO": {
     "VECO_PCT_DROP": {
@@ -2044,8 +2046,7 @@
     },
     "NEOV_PCT_DROP": {
       "last_fired": "2026-12-15T16:26:58Z"
-    },
-    "_confirm_NEOV_RSI_OS": 1
+    }
   },
   "GLW": {
     "GLW_MTF_BULL": {
@@ -2080,7 +2081,8 @@
     },
     "CDNL_SL_BREAK": {
       "last_fired": "2026-07-27T14:41:52Z"
-    }
+    },
+    "_confirm_CDNL_MTF_BULL": 1
   },
   "EVTV": {
     "EVTV_MTF_BULL": {
@@ -2241,7 +2243,8 @@
     "AGPU_MTF_BULL": {
       "last_fired": "2026-12-02T15:57:32Z"
     },
-    "_confirm_AGPU_RSI_OS": 1
+    "_confirm_AGPU_RSI_OS": 1,
+    "_confirm_AGPU_MTF_BULL": 1
   },
   "__earnings_alert__": {
     "last_sent": "2026-12-18T02:13:10Z"
@@ -2287,7 +2290,8 @@
     },
     "LUNG_SCORE_65": {
       "last_fired": "2026-10-29T21:57:06Z"
-    }
+    },
+    "_confirm_LUNG_MTF_BULL": 1
   },
   "WDC": {
     "WDC_MTF_BULL": {
@@ -2302,7 +2306,8 @@
       "last_fired": "2026-11-06T06:56:42Z"
     },
     "_confirm_WDC_RSI_OS": 1,
-    "_confirm_WDC_MA_GOLD": 1
+    "_confirm_WDC_MA_GOLD": 1,
+    "_confirm_WDC_MTF_BULL": 1
   },
   "__universe_earnings_digest__": {
     "last_sent": "2026-12-18T02:13:10Z"
@@ -2326,8 +2331,7 @@
       "last_fired": "2026-08-26T13:43:11Z"
     },
     "_confirm_BLZE_RSI_OS": 1,
-    "_confirm_BLZE_MA_GOLD": 1,
-    "_confirm_BLZE_MTF_BULL": 1
+    "_confirm_BLZE_MA_GOLD": 1
   },
   "AXTI": {
     "AXTI_MTF_BULL": {
@@ -2436,7 +2440,8 @@
     "open_conviction": 4,
     "open_conviction_total": 5,
     "open_rr_ratio": 1.5,
-    "open_alert_type": "mtf_alignment"
+    "open_alert_type": "mtf_alignment",
+    "_confirm_CVV_MTF_BULL": 1
   },
   "DHX": {
     "DHX_MA_DEATH": {
@@ -2666,7 +2671,8 @@
     "ECOR_PCT_DROP": {
       "last_fired": "2026-11-13T10:27:10Z"
     },
-    "_confirm_ECOR_RSI_OS": 1
+    "_confirm_ECOR_RSI_OS": 1,
+    "_confirm_ECOR_MTF_BULL": 1
   },
   "TLYS": {
     "TLYS_MTF_BULL": {
@@ -2705,7 +2711,8 @@
     },
     "AEYE_PCT_DROP": {
       "last_fired": "2026-11-17T19:56:42Z"
-    }
+    },
+    "_confirm_AEYE_MTF_BULL": 1
   },
   "CSAI": {
     "CSAI_PCT_DROP": {
@@ -2878,8 +2885,7 @@
     },
     "NTSK_SL_BREAK": {
       "last_fired": "2026-12-11T14:43:37Z"
-    },
-    "_confirm_NTSK_MTF_BULL": 1
+    }
   },
   "CHPT": {
     "CHPT_MA_DEATH": {
@@ -2900,8 +2906,8 @@
     "last_buy_reminder_at": "2026-12-18T09:28:07Z",
     "open_entry": 10.380000114440918,
     "open_time": "2026-12-18T09:28:07Z",
-    "open_peak": 11.779999732971191,
-    "open_stop": 11.190999746322632,
+    "open_peak": 11.930000305175781,
+    "open_stop": 11.333500289916993,
     "open_target": 11.937,
     "open_conviction": 5,
     "open_conviction_total": 5,
@@ -2924,7 +2930,8 @@
     "VITL_SL_BREAK": {
       "last_fired": "2026-12-10T18:11:56Z"
     },
-    "last_sell_at": "2026-12-10T18:11:56Z"
+    "last_sell_at": "2026-12-10T18:11:56Z",
+    "_confirm_VITL_MTF_BULL": 1
   },
   "VRA": {
     "VRA_MTF_BULL": {
@@ -2945,7 +2952,6 @@
     "DH_MTF_BULL": {
       "last_fired": "2026-12-14T09:27:39Z"
     },
-    "_confirm_DH_MTF_BULL": 1,
     "DH_SL_BREAK": {
       "last_fired": "2026-12-16T17:27:56Z"
     },
