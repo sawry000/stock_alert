@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-11-11T07:41:29Z",
-    "symbol": "TMCI",
-    "alert_id": "TMCI_MTF_BULL",
-    "type": "mtf_alignment",
-    "action": "BUY",
-    "price": 4.880000114440918,
-    "change_pct": 2.0920526033664797,
-    "value": 3,
-    "entry_price": null,
-    "pnl_pct": null,
-    "days_held": null,
-    "entry_alert_type": null,
-    "conviction_score": 5,
-    "conviction_total": 5,
-    "rr_ratio": 1.5
-  },
-  {
     "timestamp": "2026-11-11T08:10:55Z",
     "symbol": "HIMS",
     "alert_id": "HIMS_PCT_DROP",
@@ -8498,5 +8481,22 @@
     "conviction_score": 4,
     "conviction_total": 5,
     "rr_ratio": 1.5
+  },
+  {
+    "timestamp": "2026-12-18T15:27:12Z",
+    "symbol": "TLS",
+    "alert_id": "TLS_TRAIL_ADJUST",
+    "type": "trailing_stop_moved",
+    "action": "ADJUST",
+    "price": 11.760000228881836,
+    "change_pct": 9.01001324510415,
+    "value": 11.172,
+    "entry_price": 10.869999885559082,
+    "pnl_pct": null,
+    "days_held": null,
+    "entry_alert_type": null,
+    "conviction_score": null,
+    "conviction_total": null,
+    "rr_ratio": null
   }
 ]
