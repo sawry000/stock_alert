@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-11-12T15:40:56Z",
-    "symbol": "TGEN",
-    "alert_id": "TGEN_VOL_3X",
-    "type": "volume_spike",
-    "action": "BUY",
-    "price": 2.2111001014709473,
-    "change_pct": 22.16022660060482,
-    "value": 3.6509229696502623,
-    "entry_price": null,
-    "pnl_pct": null,
-    "days_held": null,
-    "entry_alert_type": null,
-    "conviction_score": 4,
-    "conviction_total": 5,
-    "rr_ratio": 1.5
-  },
-  {
     "timestamp": "2026-11-12T15:40:57Z",
     "symbol": "TGEN",
     "alert_id": "TGEN_PCT_UP",
@@ -8496,6 +8479,23 @@
     "days_held": null,
     "entry_alert_type": null,
     "conviction_score": 5,
+    "conviction_total": 5,
+    "rr_ratio": 1.5
+  },
+  {
+    "timestamp": "2026-12-19T05:58:08Z",
+    "symbol": "TLS",
+    "alert_id": "TLS_MTF_BULL",
+    "type": "mtf_alignment",
+    "action": "BUY",
+    "price": 11.5600004196167,
+    "change_pct": 7.156103259331655,
+    "value": 3,
+    "entry_price": null,
+    "pnl_pct": null,
+    "days_held": null,
+    "entry_alert_type": null,
+    "conviction_score": 4,
     "conviction_total": 5,
     "rr_ratio": 1.5
   }
