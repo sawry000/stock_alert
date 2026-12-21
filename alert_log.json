@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-11-13T19:55:54Z",
-    "symbol": "TGEN",
-    "alert_id": "TGEN_SL_BREAK",
-    "type": "support_resistance",
-    "action": "SELL",
-    "price": 1.9299999475479126,
-    "change_pct": -12.272729656913071,
-    "value": 1.9299999475479126,
-    "entry_price": 2.2111001014709473,
-    "pnl_pct": -12.7131,
-    "days_held": 1.18,
-    "entry_alert_type": "volume_spike",
-    "conviction_score": 4,
-    "conviction_total": 5,
-    "rr_ratio": 1.5
-  },
-  {
     "timestamp": "2026-11-15T02:26:33Z",
     "symbol": "CVV",
     "alert_id": "CVV_MA_GOLD",
@@ -8496,6 +8479,23 @@
     "days_held": null,
     "entry_alert_type": null,
     "conviction_score": 5,
+    "conviction_total": 5,
+    "rr_ratio": 1.5
+  },
+  {
+    "timestamp": "2026-12-21T19:56:51Z",
+    "symbol": "FATN",
+    "alert_id": "FATN_SL_BREAK",
+    "type": "support_resistance",
+    "action": "SELL",
+    "price": 5.260000228881836,
+    "change_pct": -4.189431167908275,
+    "value": 5.260000228881836,
+    "entry_price": 4.889999866485596,
+    "pnl_pct": 7.5665,
+    "days_held": 3.44,
+    "entry_alert_type": "mtf_alignment",
+    "conviction_score": 4,
     "conviction_total": 5,
     "rr_ratio": 1.5
   }
