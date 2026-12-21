@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-11-15T02:26:33Z",
-    "symbol": "CVV",
-    "alert_id": "CVV_MA_GOLD",
-    "type": "ma_crossover",
-    "action": "BUY",
-    "price": 4.539999961853027,
-    "change_pct": 14.070350800327322,
-    "value": 0.689,
-    "entry_price": null,
-    "pnl_pct": null,
-    "days_held": null,
-    "entry_alert_type": null,
-    "conviction_score": 4,
-    "conviction_total": 5,
-    "rr_ratio": 1.5
-  },
-  {
     "timestamp": "2026-11-15T02:26:35Z",
     "symbol": "CVV",
     "alert_id": "CVV_MTF_BULL",
@@ -8498,5 +8481,22 @@
     "conviction_score": 4,
     "conviction_total": 5,
     "rr_ratio": 1.5
+  },
+  {
+    "timestamp": "2026-12-21T22:43:23Z",
+    "symbol": "DH",
+    "alert_id": "DH_PCT_DROP",
+    "type": "percent_change",
+    "action": "SELL",
+    "price": 1.149999976158142,
+    "change_pct": -19.014086186046327,
+    "value": -19.014086186046327,
+    "entry_price": null,
+    "pnl_pct": null,
+    "days_held": null,
+    "entry_alert_type": null,
+    "conviction_score": null,
+    "conviction_total": null,
+    "rr_ratio": null
   }
 ]
