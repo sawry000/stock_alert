@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-11-13T18:42:04Z",
-    "symbol": "CVV",
-    "alert_id": "CVV_MTF_BULL",
-    "type": "mtf_alignment",
-    "action": "BUY",
-    "price": 4.525000095367432,
-    "change_pct": 13.408523422354687,
-    "value": 3,
-    "entry_price": null,
-    "pnl_pct": null,
-    "days_held": null,
-    "entry_alert_type": null,
-    "conviction_score": 4,
-    "conviction_total": 5,
-    "rr_ratio": 1.5
-  },
-  {
     "timestamp": "2026-11-13T19:42:04Z",
     "symbol": "ADVB",
     "alert_id": "ADVB_PCT_DROP",
@@ -8498,5 +8481,22 @@
     "conviction_score": 4,
     "conviction_total": 5,
     "rr_ratio": 1.5
+  },
+  {
+    "timestamp": "2026-12-21T16:40:55Z",
+    "symbol": "WGS",
+    "alert_id": "WGS_TRAIL_ADJUST",
+    "type": "trailing_stop_moved",
+    "action": "ADJUST",
+    "price": 60.85499954223633,
+    "change_pct": 8.883520383317817,
+    "value": 57.8122,
+    "entry_price": 56.310001373291016,
+    "pnl_pct": null,
+    "days_held": null,
+    "entry_alert_type": null,
+    "conviction_score": null,
+    "conviction_total": null,
+    "rr_ratio": null
   }
 ]
