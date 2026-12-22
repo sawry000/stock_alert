@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-11-16T02:26:41Z",
-    "symbol": "CVV",
-    "alert_id": "CVV_MTF_BULL",
-    "type": "mtf_alignment",
-    "action": "BUY",
-    "price": 4.539999961853027,
-    "change_pct": 14.070350800327322,
-    "value": 3,
-    "entry_price": null,
-    "pnl_pct": null,
-    "days_held": null,
-    "entry_alert_type": null,
-    "conviction_score": 4,
-    "conviction_total": 5,
-    "rr_ratio": 1.5
-  },
-  {
     "timestamp": "2026-11-16T09:41:46Z",
     "symbol": "NEOV",
     "alert_id": "NEOV_MTF_BULL",
@@ -8498,5 +8481,22 @@
     "conviction_score": 4,
     "conviction_total": 5,
     "rr_ratio": 1.5
+  },
+  {
+    "timestamp": "2026-12-22T06:57:36Z",
+    "symbol": "DH",
+    "alert_id": "DH_PCT_DROP",
+    "type": "percent_change",
+    "action": "SELL",
+    "price": 1.149999976158142,
+    "change_pct": -19.014086186046327,
+    "value": -19.014086186046327,
+    "entry_price": null,
+    "pnl_pct": null,
+    "days_held": null,
+    "entry_alert_type": null,
+    "conviction_score": null,
+    "conviction_total": null,
+    "rr_ratio": null
   }
 ]
