@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-11-18T09:26:34Z",
-    "symbol": "OFRM",
-    "alert_id": "OFRM_MTF_BULL",
-    "type": "mtf_alignment",
-    "action": "BUY",
-    "price": 11.65999984741211,
-    "change_pct": -0.7659587454288564,
-    "value": 2,
-    "entry_price": null,
-    "pnl_pct": null,
-    "days_held": null,
-    "entry_alert_type": null,
-    "conviction_score": 3,
-    "conviction_total": 4,
-    "rr_ratio": 1.5
-  },
-  {
     "timestamp": "2026-11-18T15:41:03Z",
     "symbol": "BLLN",
     "alert_id": "BLLN_PCT_DROP",
@@ -8498,5 +8481,22 @@
     "conviction_score": null,
     "conviction_total": null,
     "rr_ratio": null
+  },
+  {
+    "timestamp": "2026-12-22T17:41:56Z",
+    "symbol": "CVV",
+    "alert_id": "CVV_STAGNANT_EXIT",
+    "type": "stagnant_exit",
+    "action": "SELL",
+    "price": 4.677000045776367,
+    "change_pct": -3.7654338006304653,
+    "value": 15.0,
+    "entry_price": 4.6427998542785645,
+    "pnl_pct": 0.7366,
+    "days_held": 15.01,
+    "entry_alert_type": "mtf_alignment",
+    "conviction_score": 4,
+    "conviction_total": 5,
+    "rr_ratio": 1.5
   }
 ]
