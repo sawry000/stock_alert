@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-11-18T02:11:30Z",
-    "symbol": "CVV",
-    "alert_id": "CVV_PCT_DROP",
-    "type": "percent_change",
-    "action": "SELL",
-    "price": 4.16,
-    "change_pct": -9.956709956709956,
-    "value": -9.956709956709956,
-    "entry_price": 4.525000095367432,
-    "pnl_pct": -8.0663,
-    "days_held": 4.31,
-    "entry_alert_type": "ma_crossover",
-    "conviction_score": 4,
-    "conviction_total": 5,
-    "rr_ratio": 1.5
-  },
-  {
     "timestamp": "2026-11-18T09:26:34Z",
     "symbol": "OFRM",
     "alert_id": "OFRM_MTF_BULL",
@@ -8498,5 +8481,22 @@
     "conviction_score": 4,
     "conviction_total": 5,
     "rr_ratio": 1.5
+  },
+  {
+    "timestamp": "2026-12-22T17:11:21Z",
+    "symbol": "FPS",
+    "alert_id": "FPS_PCT_DROP",
+    "type": "percent_change",
+    "action": "SELL",
+    "price": 23.420000076293945,
+    "change_pct": -8.745543157692746,
+    "value": -8.745543157692746,
+    "entry_price": null,
+    "pnl_pct": null,
+    "days_held": null,
+    "entry_alert_type": null,
+    "conviction_score": null,
+    "conviction_total": null,
+    "rr_ratio": null
   }
 ]
