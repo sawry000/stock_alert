@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-11-16T14:40:36Z",
-    "symbol": "COHR",
-    "alert_id": "COHR_SL_BREAK",
-    "type": "support_resistance",
-    "action": "SELL",
-    "price": 203.9949951171875,
-    "change_pct": -4.483309866934725,
-    "value": 203.9949951171875,
-    "entry_price": 228.83999633789062,
-    "pnl_pct": -10.8569,
-    "days_held": 6.89,
-    "entry_alert_type": "mtf_alignment",
-    "conviction_score": 4,
-    "conviction_total": 5,
-    "rr_ratio": 1.5
-  },
-  {
     "timestamp": "2026-11-16T14:40:52Z",
     "symbol": "OPTX",
     "alert_id": "OPTX_SL_BREAK",
@@ -8496,6 +8479,23 @@
     "days_held": null,
     "entry_alert_type": null,
     "conviction_score": 4,
+    "conviction_total": 5,
+    "rr_ratio": 1.5
+  },
+  {
+    "timestamp": "2026-12-22T14:27:37Z",
+    "symbol": "CHPT",
+    "alert_id": "CHPT_MTF_BULL",
+    "type": "mtf_alignment",
+    "action": "BUY",
+    "price": 12.880000114440918,
+    "change_pct": 1.0196087407130823,
+    "value": 3,
+    "entry_price": null,
+    "pnl_pct": null,
+    "days_held": null,
+    "entry_alert_type": null,
+    "conviction_score": 5,
     "conviction_total": 5,
     "rr_ratio": 1.5
   }
