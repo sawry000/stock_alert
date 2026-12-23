@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-11-20T14:41:37Z",
-    "symbol": "OFRM",
-    "alert_id": "OFRM_TRAIL_ADJUST",
-    "type": "trailing_stop_moved",
-    "action": "ADJUST",
-    "price": 12.699999809265137,
-    "change_pct": 2.502016216829186,
-    "value": 12.065,
-    "entry_price": 11.699999809265137,
-    "pnl_pct": null,
-    "days_held": null,
-    "entry_alert_type": null,
-    "conviction_score": null,
-    "conviction_total": null,
-    "rr_ratio": null
-  },
-  {
     "timestamp": "2026-11-20T14:41:40Z",
     "symbol": "PESI",
     "alert_id": "PESI_MA_DEATH",
@@ -8498,5 +8481,22 @@
     "conviction_score": null,
     "conviction_total": null,
     "rr_ratio": null
+  },
+  {
+    "timestamp": "2026-12-23T15:57:26Z",
+    "symbol": "CELU",
+    "alert_id": "CELU_PCT_UP",
+    "type": "percent_change",
+    "action": "BUY",
+    "price": 0.8439499735832214,
+    "change_pct": 17.37829952478741,
+    "value": 17.37829952478741,
+    "entry_price": null,
+    "pnl_pct": null,
+    "days_held": null,
+    "entry_alert_type": null,
+    "conviction_score": 4,
+    "conviction_total": 5,
+    "rr_ratio": 1.5
   }
 ]
