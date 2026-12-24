@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-11-20T15:26:52Z",
-    "symbol": "FTK",
-    "alert_id": "FTK_SL_BREAK",
-    "type": "support_resistance",
-    "action": "SELL",
-    "price": 22.899999618530273,
-    "change_pct": -6.454248175045989,
-    "value": 22.899999618530273,
-    "entry_price": 25.979999542236328,
-    "pnl_pct": -11.8553,
-    "days_held": 10.75,
-    "entry_alert_type": "mtf_alignment",
-    "conviction_score": 5,
-    "conviction_total": 5,
-    "rr_ratio": 1.5
-  },
-  {
     "timestamp": "2026-11-20T16:12:06Z",
     "symbol": "WRBY",
     "alert_id": "WRBY_MA_DEATH",
@@ -8498,5 +8481,22 @@
     "conviction_score": 4,
     "conviction_total": 5,
     "rr_ratio": 1.5
+  },
+  {
+    "timestamp": "2026-12-24T06:41:11Z",
+    "symbol": "AGL",
+    "alert_id": "AGL_MA_DEATH",
+    "type": "ma_crossover",
+    "action": "SELL",
+    "price": 88.5199966430664,
+    "change_pct": -4.601792603657291,
+    "value": 0,
+    "entry_price": null,
+    "pnl_pct": null,
+    "days_held": null,
+    "entry_alert_type": null,
+    "conviction_score": null,
+    "conviction_total": null,
+    "rr_ratio": null
   }
 ]
