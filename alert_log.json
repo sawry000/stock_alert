@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-11-20T19:26:16Z",
-    "symbol": "SNDK",
-    "alert_id": "SNDK_PCT_DROP",
-    "type": "percent_change",
-    "action": "SELL",
-    "price": 79.0,
-    "change_pct": -15.434535358265874,
-    "value": -15.434535358265874,
-    "entry_price": null,
-    "pnl_pct": null,
-    "days_held": null,
-    "entry_alert_type": null,
-    "conviction_score": null,
-    "conviction_total": null,
-    "rr_ratio": null
-  },
-  {
     "timestamp": "2026-11-20T20:11:35Z",
     "symbol": "OFRM",
     "alert_id": "OFRM_SL_BREAK",
@@ -8498,5 +8481,22 @@
     "conviction_score": 4,
     "conviction_total": 5,
     "rr_ratio": 1.5
+  },
+  {
+    "timestamp": "2026-12-24T15:26:30Z",
+    "symbol": "MXL",
+    "alert_id": "MXL_MA_DEATH",
+    "type": "ma_crossover",
+    "action": "SELL",
+    "price": 48.595001220703125,
+    "change_pct": -2.7711060009941413,
+    "value": 0,
+    "entry_price": null,
+    "pnl_pct": null,
+    "days_held": null,
+    "entry_alert_type": null,
+    "conviction_score": null,
+    "conviction_total": null,
+    "rr_ratio": null
   }
 ]
