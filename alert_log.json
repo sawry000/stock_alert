@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-11-23T02:12:10Z",
-    "symbol": "BYRN",
-    "alert_id": "BYRN_PCT_DROP",
-    "type": "percent_change",
-    "action": "SELL",
-    "price": 3.059999942779541,
-    "change_pct": -13.06818344376304,
-    "value": -13.06818344376304,
-    "entry_price": null,
-    "pnl_pct": null,
-    "days_held": null,
-    "entry_alert_type": null,
-    "conviction_score": null,
-    "conviction_total": null,
-    "rr_ratio": null
-  },
-  {
     "timestamp": "2026-11-23T02:12:17Z",
     "symbol": "WRBY",
     "alert_id": "WRBY_MA_DEATH",
@@ -8495,6 +8478,23 @@
     "pnl_pct": null,
     "days_held": null,
     "entry_alert_type": null,
+    "conviction_score": 5,
+    "conviction_total": 5,
+    "rr_ratio": 1.5
+  },
+  {
+    "timestamp": "2026-12-28T17:13:25Z",
+    "symbol": "SMXT",
+    "alert_id": "SMXT_SL_BREAK",
+    "type": "support_resistance",
+    "action": "SELL",
+    "price": 7.630000114440918,
+    "change_pct": 3.6684779351707504,
+    "value": 7.630000114440918,
+    "entry_price": 8.565600395202637,
+    "pnl_pct": -10.9228,
+    "days_held": 0.01,
+    "entry_alert_type": "alert_score",
     "conviction_score": 5,
     "conviction_total": 5,
     "rr_ratio": 1.5
