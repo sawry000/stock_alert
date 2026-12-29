@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-11-23T20:27:13Z",
-    "symbol": "CVV",
-    "alert_id": "CVV_MTF_BULL",
-    "type": "mtf_alignment",
-    "action": "BUY",
-    "price": 4.389999866485596,
-    "change_pct": 3.870903522752124,
-    "value": 2,
-    "entry_price": null,
-    "pnl_pct": null,
-    "days_held": null,
-    "entry_alert_type": null,
-    "conviction_score": 4,
-    "conviction_total": 5,
-    "rr_ratio": 1.5
-  },
-  {
     "timestamp": "2026-11-23T20:58:32Z",
     "symbol": "NTSK",
     "alert_id": "NTSK_MTF_BULL",
@@ -8498,5 +8481,22 @@
     "conviction_score": 4,
     "conviction_total": 5,
     "rr_ratio": 1.5
+  },
+  {
+    "timestamp": "2026-12-29T18:40:49Z",
+    "symbol": "AEHR",
+    "alert_id": "AEHR_MA_DEATH",
+    "type": "ma_crossover",
+    "action": "SELL",
+    "price": 47.810001373291016,
+    "change_pct": -5.025821666088573,
+    "value": 0,
+    "entry_price": null,
+    "pnl_pct": null,
+    "days_held": null,
+    "entry_alert_type": null,
+    "conviction_score": null,
+    "conviction_total": null,
+    "rr_ratio": null
   }
 ]
