@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-11-23T14:41:05Z",
-    "symbol": "AGL",
-    "alert_id": "AGL_MA_DEATH",
-    "type": "ma_crossover",
-    "action": "SELL",
-    "price": 79.91000366210938,
-    "change_pct": -11.42761731089628,
-    "value": 0,
-    "entry_price": null,
-    "pnl_pct": null,
-    "days_held": null,
-    "entry_alert_type": null,
-    "conviction_score": null,
-    "conviction_total": null,
-    "rr_ratio": null
-  },
-  {
     "timestamp": "2026-11-23T14:43:06Z",
     "symbol": "CHPT",
     "alert_id": "CHPT_MA_DEATH",
@@ -8498,5 +8481,22 @@
     "conviction_score": null,
     "conviction_total": null,
     "rr_ratio": null
+  },
+  {
+    "timestamp": "2026-12-29T12:12:42Z",
+    "symbol": "CHPT",
+    "alert_id": "CHPT_MTF_BULL",
+    "type": "mtf_alignment",
+    "action": "BUY",
+    "price": 12.220000267028809,
+    "change_pct": -0.24489577935666454,
+    "value": 2,
+    "entry_price": null,
+    "pnl_pct": null,
+    "days_held": null,
+    "entry_alert_type": null,
+    "conviction_score": 5,
+    "conviction_total": 5,
+    "rr_ratio": 1.5
   }
 ]
