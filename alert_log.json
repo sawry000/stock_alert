@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-11-24T15:25:45Z",
-    "symbol": "ICHR",
-    "alert_id": "ICHR_PCT_DROP",
-    "type": "percent_change",
-    "action": "SELL",
-    "price": 26.3799991607666,
-    "change_pct": -14.930670232935828,
-    "value": -14.930670232935828,
-    "entry_price": null,
-    "pnl_pct": null,
-    "days_held": null,
-    "entry_alert_type": null,
-    "conviction_score": null,
-    "conviction_total": null,
-    "rr_ratio": null
-  },
-  {
     "timestamp": "2026-11-24T15:26:21Z",
     "symbol": "SVCO",
     "alert_id": "SVCO_PCT_DROP",
@@ -8496,6 +8479,23 @@
     "days_held": null,
     "entry_alert_type": null,
     "conviction_score": 4,
+    "conviction_total": 5,
+    "rr_ratio": 1.5
+  },
+  {
+    "timestamp": "2026-12-30T14:42:06Z",
+    "symbol": "DHX",
+    "alert_id": "DHX_MA_DEATH",
+    "type": "ma_crossover",
+    "action": "SELL",
+    "price": 3.8550000190734863,
+    "change_pct": -1.9083964612344486,
+    "value": 0,
+    "entry_price": 4.139999866485596,
+    "pnl_pct": -6.8841,
+    "days_held": 12.09,
+    "entry_alert_type": "mtf_alignment",
+    "conviction_score": 5,
     "conviction_total": 5,
     "rr_ratio": 1.5
   }
