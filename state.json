@@ -1808,7 +1808,8 @@
     },
     "ZVIA_MA_GOLD": {
       "last_fired": "2026-11-06T09:11:24Z"
-    }
+    },
+    "_confirm_ZVIA_MTF_BULL": 1
   },
   "VPG": {
     "VPG_PCT_DROP": {
@@ -1892,7 +1893,8 @@
     "open_conviction": 5,
     "open_conviction_total": 5,
     "open_rr_ratio": 1.5,
-    "open_alert_type": "mtf_alignment"
+    "open_alert_type": "mtf_alignment",
+    "_confirm_TKNO_MTF_BULL": 1
   },
   "SNDK": {
     "SNDK_PCT_DROP": {
@@ -2969,8 +2971,7 @@
     "open_alert_type": "ma_crossover",
     "TXG_MTF_BULL": {
       "last_fired": "2026-12-18T13:27:57Z"
-    },
-    "_confirm_TXG_MTF_BULL": 1
+    }
   },
   "ASYS": {
     "ASYS_MTF_BULL": {
