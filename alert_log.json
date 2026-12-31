@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-11-25T16:26:30Z",
-    "symbol": "SVCO",
-    "alert_id": "SVCO_MA_DEATH",
-    "type": "ma_crossover",
-    "action": "SELL",
-    "price": 6.170000076293945,
-    "change_pct": -2.218699266340005,
-    "value": 0,
-    "entry_price": null,
-    "pnl_pct": null,
-    "days_held": null,
-    "entry_alert_type": null,
-    "conviction_score": null,
-    "conviction_total": null,
-    "rr_ratio": null
-  },
-  {
     "timestamp": "2026-11-25T20:12:31Z",
     "symbol": "NTSK",
     "alert_id": "NTSK_TRAIL_ADJUST",
@@ -8498,5 +8481,22 @@
     "conviction_score": 4,
     "conviction_total": 5,
     "rr_ratio": 1.5
+  },
+  {
+    "timestamp": "2026-12-31T19:25:35Z",
+    "symbol": "RIOT",
+    "alert_id": "RIOT_MA_DEATH",
+    "type": "ma_crossover",
+    "action": "SELL",
+    "price": 16.75,
+    "change_pct": -2.193207829214735,
+    "value": 0,
+    "entry_price": null,
+    "pnl_pct": null,
+    "days_held": null,
+    "entry_alert_type": null,
+    "conviction_score": null,
+    "conviction_total": null,
+    "rr_ratio": null
   }
 ]
