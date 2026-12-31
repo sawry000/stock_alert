@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-11-25T14:56:27Z",
-    "symbol": "CELU",
-    "alert_id": "CELU_SL_BREAK",
-    "type": "support_resistance",
-    "action": "SELL",
-    "price": 0.6606000065803528,
-    "change_pct": -11.0063276639997,
-    "value": 0.6606000065803528,
-    "entry_price": 0.7400000095367432,
-    "pnl_pct": -10.7297,
-    "days_held": 0.99,
-    "entry_alert_type": "percent_change",
-    "conviction_score": 4,
-    "conviction_total": 5,
-    "rr_ratio": 1.5
-  },
-  {
     "timestamp": "2026-11-25T16:26:30Z",
     "symbol": "SVCO",
     "alert_id": "SVCO_MA_DEATH",
@@ -8496,6 +8479,23 @@
     "days_held": 9.9,
     "entry_alert_type": "mtf_alignment",
     "conviction_score": 5,
+    "conviction_total": 5,
+    "rr_ratio": 1.5
+  },
+  {
+    "timestamp": "2026-12-31T16:41:32Z",
+    "symbol": "INBS",
+    "alert_id": "INBS_SL_BREAK",
+    "type": "support_resistance",
+    "action": "SELL",
+    "price": 1.8551000356674194,
+    "change_pct": 18.159237940599958,
+    "value": 1.8551000356674194,
+    "entry_price": 1.8350000381469727,
+    "pnl_pct": 1.0954,
+    "days_held": 0.06,
+    "entry_alert_type": "percent_change",
+    "conviction_score": 4,
     "conviction_total": 5,
     "rr_ratio": 1.5
   }
