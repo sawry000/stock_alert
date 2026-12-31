@@ -21,7 +21,7 @@
     }
   },
   "__daily_summary__": {
-    "last_sent": "2026-12-30T02:13:25Z"
+    "last_sent": "2026-12-31T02:12:59Z"
   },
   "RDW": {
     "RDW_VOL_SPIKE": {
@@ -1808,8 +1808,7 @@
     },
     "ZVIA_MA_GOLD": {
       "last_fired": "2026-11-06T09:11:24Z"
-    },
-    "_confirm_ZVIA_MTF_BULL": 1
+    }
   },
   "VPG": {
     "VPG_PCT_DROP": {
@@ -1932,8 +1931,7 @@
     },
     "RFIL_MA_GOLD": {
       "last_fired": "2026-12-18T09:11:39Z"
-    },
-    "_confirm_RFIL_MTF_BULL": 1
+    }
   },
   "SVCO": {
     "SVCO_MTF_BULL": {
@@ -1954,7 +1952,8 @@
     "SVCO_SL_BREAK": {
       "last_fired": "2026-10-08T13:41:51Z"
     },
-    "_confirm_SVCO_MA_GOLD": 1
+    "_confirm_SVCO_MA_GOLD": 1,
+    "_confirm_SVCO_MTF_BULL": 1
   },
   "VECO": {
     "VECO_PCT_DROP": {
@@ -2175,7 +2174,7 @@
     "open_alert_type": "mtf_alignment"
   },
   "__position_status__": {
-    "last_sent": "2026-12-30T02:13:25Z"
+    "last_sent": "2026-12-31T02:13:00Z"
   },
   "PESI": {
     "PESI_MTF_BULL": {
@@ -2222,10 +2221,10 @@
     "_confirm_AGPU_RSI_OS": 1
   },
   "__earnings_alert__": {
-    "last_sent": "2026-12-30T02:13:25Z"
+    "last_sent": "2026-12-31T02:13:00Z"
   },
   "__trailing_stop_digest__": {
-    "last_sent": "2026-12-30T02:13:25Z"
+    "last_sent": "2026-12-31T02:13:00Z"
   },
   "RELL": {
     "RELL_MTF_BULL": {
@@ -2294,7 +2293,7 @@
     "open_alert_type": "mtf_alignment"
   },
   "__universe_earnings_digest__": {
-    "last_sent": "2026-12-30T02:13:25Z"
+    "last_sent": "2026-12-31T02:13:00Z"
   },
   "BLZE": {
     "BLZE_MA_GOLD": {
@@ -2315,7 +2314,8 @@
       "last_fired": "2026-08-26T13:43:11Z"
     },
     "_confirm_BLZE_RSI_OS": 1,
-    "_confirm_BLZE_MA_GOLD": 1
+    "_confirm_BLZE_MA_GOLD": 1,
+    "_confirm_BLZE_MTF_BULL": 1
   },
   "AXTI": {
     "AXTI_MTF_BULL": {
@@ -2508,8 +2508,7 @@
     "open_conviction": 5,
     "open_conviction_total": 5,
     "open_rr_ratio": 1.5,
-    "open_alert_type": "mtf_alignment",
-    "_confirm_FTK_MTF_BULL": 1
+    "open_alert_type": "mtf_alignment"
   },
   "IQST": {
     "IQST_PCT_DROP": {
@@ -2665,7 +2664,8 @@
     },
     "AEYE_PCT_DROP": {
       "last_fired": "2026-11-17T19:56:42Z"
-    }
+    },
+    "_confirm_AEYE_MTF_BULL": 1
   },
   "CSAI": {
     "CSAI_PCT_DROP": {
@@ -2799,8 +2799,7 @@
     "open_conviction": 4,
     "open_conviction_total": 5,
     "open_rr_ratio": 1.5,
-    "open_alert_type": "mtf_alignment",
-    "_confirm_EVGO_MTF_BULL": 1
+    "open_alert_type": "mtf_alignment"
   },
   "TLS": {
     "TLS_MTF_BULL": {
@@ -2849,8 +2848,7 @@
     },
     "NTSK_SL_BREAK": {
       "last_fired": "2026-12-11T14:43:37Z"
-    },
-    "_confirm_NTSK_MTF_BULL": 1
+    }
   },
   "CHPT": {
     "CHPT_MA_DEATH": {
@@ -2898,7 +2896,8 @@
     "VITL_SL_BREAK": {
       "last_fired": "2026-12-10T18:11:56Z"
     },
-    "last_sell_at": "2026-12-10T18:11:56Z"
+    "last_sell_at": "2026-12-10T18:11:56Z",
+    "_confirm_VITL_MTF_BULL": 1
   },
   "VRA": {
     "VRA_MTF_BULL": {
