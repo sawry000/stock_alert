@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-11-26T06:42:08Z",
-    "symbol": "HCTI",
-    "alert_id": "HCTI_PCT_DROP",
-    "type": "percent_change",
-    "action": "SELL",
-    "price": 0.4620000123977661,
-    "change_pct": -83.79288527335417,
-    "value": -83.79288527335417,
-    "entry_price": null,
-    "pnl_pct": null,
-    "days_held": null,
-    "entry_alert_type": null,
-    "conviction_score": null,
-    "conviction_total": null,
-    "rr_ratio": null
-  },
-  {
     "timestamp": "2026-11-26T14:57:24Z",
     "symbol": "HCTI",
     "alert_id": "HCTI_PCT_DROP",
@@ -8498,5 +8481,22 @@
     "conviction_score": null,
     "conviction_total": null,
     "rr_ratio": null
+  },
+  {
+    "timestamp": "2027-01-01T09:12:28Z",
+    "symbol": "SSII",
+    "alert_id": "SSII_PCT_UP",
+    "type": "percent_change",
+    "action": "BUY",
+    "price": 1.7999999523162842,
+    "change_pct": 36.363632751233645,
+    "value": 36.363632751233645,
+    "entry_price": null,
+    "pnl_pct": null,
+    "days_held": null,
+    "entry_alert_type": null,
+    "conviction_score": 4,
+    "conviction_total": 5,
+    "rr_ratio": 1.5
   }
 ]
