@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-11-26T14:57:24Z",
-    "symbol": "HCTI",
-    "alert_id": "HCTI_PCT_DROP",
-    "type": "percent_change",
-    "action": "SELL",
-    "price": 0.4620000123977661,
-    "change_pct": -83.79288527335417,
-    "value": -83.79288527335417,
-    "entry_price": null,
-    "pnl_pct": null,
-    "days_held": null,
-    "entry_alert_type": null,
-    "conviction_score": null,
-    "conviction_total": null,
-    "rr_ratio": null
-  },
-  {
     "timestamp": "2026-11-26T16:26:35Z",
     "symbol": "SVCO",
     "alert_id": "SVCO_MA_DEATH",
@@ -8496,6 +8479,23 @@
     "days_held": null,
     "entry_alert_type": null,
     "conviction_score": 4,
+    "conviction_total": 5,
+    "rr_ratio": 1.5
+  },
+  {
+    "timestamp": "2027-01-01T09:27:57Z",
+    "symbol": "TXG",
+    "alert_id": "TXG_STAGNANT_EXIT",
+    "type": "stagnant_exit",
+    "action": "SELL",
+    "price": 70.55999755859375,
+    "change_pct": -1.589961564025457,
+    "value": 15.0,
+    "entry_price": 71.66999816894531,
+    "pnl_pct": -1.5488,
+    "days_held": 15.01,
+    "entry_alert_type": "ma_crossover",
+    "conviction_score": 5,
     "conviction_total": 5,
     "rr_ratio": 1.5
   }
