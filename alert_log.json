@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": "2026-11-27T15:12:50Z",
-    "symbol": "HCTI",
-    "alert_id": "HCTI_PCT_DROP",
-    "type": "percent_change",
-    "action": "SELL",
-    "price": 0.4624,
-    "change_pct": -83.77885357468602,
-    "value": -83.77885357468602,
-    "entry_price": null,
-    "pnl_pct": null,
-    "days_held": null,
-    "entry_alert_type": null,
-    "conviction_score": null,
-    "conviction_total": null,
-    "rr_ratio": null
-  },
-  {
     "timestamp": "2026-11-27T15:28:11Z",
     "symbol": "NTSK",
     "alert_id": "NTSK_TRAIL_ADJUST",
@@ -8498,5 +8481,22 @@
     "conviction_score": 4,
     "conviction_total": 5,
     "rr_ratio": 1.5
+  },
+  {
+    "timestamp": "2027-01-02T07:42:06Z",
+    "symbol": "MNTK",
+    "alert_id": "MNTK_PCT_DROP",
+    "type": "percent_change",
+    "action": "SELL",
+    "price": 0.31700000166893005,
+    "change_pct": -52.686566915085066,
+    "value": -52.686566915085066,
+    "entry_price": null,
+    "pnl_pct": null,
+    "days_held": null,
+    "entry_alert_type": null,
+    "conviction_score": null,
+    "conviction_total": null,
+    "rr_ratio": null
   }
 ]
