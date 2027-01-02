@@ -2810,7 +2810,8 @@
     "open_conviction": 4,
     "open_conviction_total": 5,
     "open_rr_ratio": 1.5,
-    "open_alert_type": "mtf_alignment"
+    "open_alert_type": "mtf_alignment",
+    "_confirm_EVGO_MTF_BULL": 1
   },
   "TLS": {
     "TLS_MTF_BULL": {
@@ -2859,7 +2860,8 @@
     },
     "NTSK_SL_BREAK": {
       "last_fired": "2026-12-11T14:43:37Z"
-    }
+    },
+    "_confirm_NTSK_MTF_BULL": 1
   },
   "CHPT": {
     "CHPT_MA_DEATH": {
@@ -2886,7 +2888,8 @@
       "last_fired": "2026-12-01T20:57:53Z"
     },
     "last_sell_at": "2026-12-01T20:57:53Z",
-    "_confirm_TNDM_MA_GOLD": 1
+    "_confirm_TNDM_MA_GOLD": 1,
+    "_confirm_TNDM_MTF_BULL": 1
   },
   "VITL": {
     "VITL_MTF_BULL": {
@@ -2946,8 +2949,7 @@
     "TXG_MTF_BULL": {
       "last_fired": "2026-12-18T13:27:57Z"
     },
-    "last_sell_at": "2027-01-01T09:27:57Z",
-    "_confirm_TXG_MTF_BULL": 1
+    "last_sell_at": "2027-01-01T09:27:57Z"
   },
   "ASYS": {
     "ASYS_MTF_BULL": {
